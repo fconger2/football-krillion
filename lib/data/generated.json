@@ -1,0 +1,6262 @@
+{
+ "source": "nflverse (CC-BY 4.0)",
+ "through": 2025,
+ "prompts": [
+  {
+   "id": "pass-4500",
+   "category": "Season stats",
+   "answerKind": "player",
+   "text": "Quarterbacks who threw for 4,500+ yards in a season (1999–2025)",
+   "hint": "Regular season only.",
+   "answers": [
+    {
+     "name": "Tom Brady",
+     "tier": 1,
+     "note": "8 seasons, 2007–2022"
+    },
+    {
+     "name": "Drew Brees",
+     "tier": 1,
+     "note": "8 seasons, 2008–2016"
+    },
+    {
+     "name": "Aaron Rodgers",
+     "tier": 1,
+     "note": "2011"
+    },
+    {
+     "name": "Peyton Manning",
+     "tier": 1,
+     "note": "6 seasons, 2004–2014"
+    },
+    {
+     "name": "Philip Rivers",
+     "tier": 1,
+     "note": "5 seasons, 2010–2019"
+    },
+    {
+     "name": "Patrick Mahomes",
+     "tier": 1,
+     "note": "2018, 2020, 2021, 2022"
+    },
+    {
+     "name": "Josh Allen",
+     "tier": 1,
+     "note": "2020"
+    },
+    {
+     "name": "Eli Manning",
+     "tier": 1,
+     "note": "2011"
+    },
+    {
+     "name": "Joe Burrow",
+     "tier": 1,
+     "note": "2021, 2024"
+    },
+    {
+     "name": "Matthew Stafford",
+     "tier": 2,
+     "note": "5 seasons, 2011–2025"
+    },
+    {
+     "name": "Matt Ryan",
+     "tier": 2,
+     "note": "7 seasons, 2012–2020"
+    },
+    {
+     "name": "Ben Roethlisberger",
+     "tier": 2,
+     "note": "2014, 2018"
+    },
+    {
+     "name": "Jared Goff",
+     "tier": 2,
+     "note": "5 seasons, 2018–2025"
+    },
+    {
+     "name": "Dak Prescott",
+     "tier": 2,
+     "note": "2019, 2023, 2025"
+    },
+    {
+     "name": "Baker Mayfield",
+     "tier": 2,
+     "note": "2024"
+    },
+    {
+     "name": "Justin Herbert",
+     "tier": 2,
+     "note": "2021, 2022"
+    },
+    {
+     "name": "Andrew Luck",
+     "tier": 2,
+     "note": "2014, 2018"
+    },
+    {
+     "name": "Tony Romo",
+     "tier": 2,
+     "note": "2012"
+    },
+    {
+     "name": "Tua Tagovailoa",
+     "tier": 2,
+     "note": "2023"
+    },
+    {
+     "name": "Kurt Warner",
+     "tier": 2,
+     "note": "2001, 2008"
+    },
+    {
+     "name": "Kirk Cousins",
+     "tier": 3,
+     "note": "2016, 2022"
+    },
+    {
+     "name": "Derek Carr",
+     "tier": 3,
+     "note": "2021"
+    },
+    {
+     "name": "Carson Palmer",
+     "tier": 3,
+     "note": "2015"
+    },
+    {
+     "name": "Jameis Winston",
+     "tier": 4,
+     "note": "2019"
+    },
+    {
+     "name": "Deshaun Watson",
+     "tier": 4,
+     "note": "2020"
+    },
+    {
+     "name": "Jay Cutler",
+     "tier": 4,
+     "note": "2008"
+    },
+    {
+     "name": "Daunte Culpepper",
+     "tier": 4,
+     "note": "2004"
+    },
+    {
+     "name": "Matt Schaub",
+     "tier": 4,
+     "note": "2009"
+    },
+    {
+     "name": "Rich Gannon",
+     "tier": 4,
+     "note": "2002"
+    },
+    {
+     "name": "Trent Green",
+     "tier": 5,
+     "note": "2004"
+    }
+   ]
+  },
+  {
+   "id": "pass-40td",
+   "category": "Season stats",
+   "answerKind": "player",
+   "text": "Quarterbacks who threw 40+ touchdown passes in a season (1999–2025)",
+   "hint": "Regular season only.",
+   "answers": [
+    {
+     "name": "Aaron Rodgers",
+     "tier": 1,
+     "note": "2011, 2016, 2020"
+    },
+    {
+     "name": "Tom Brady",
+     "tier": 1,
+     "note": "2007, 2020, 2021"
+    },
+    {
+     "name": "Drew Brees",
+     "tier": 1,
+     "note": "2011, 2012"
+    },
+    {
+     "name": "Peyton Manning",
+     "tier": 1,
+     "note": "2004, 2013"
+    },
+    {
+     "name": "Patrick Mahomes",
+     "tier": 1,
+     "note": "2018, 2022"
+    },
+    {
+     "name": "Lamar Jackson",
+     "tier": 1,
+     "note": "2024"
+    },
+    {
+     "name": "Joe Burrow",
+     "tier": 2,
+     "note": "2024"
+    },
+    {
+     "name": "Matthew Stafford",
+     "tier": 3,
+     "note": "2011, 2021, 2025"
+    },
+    {
+     "name": "Russell Wilson",
+     "tier": 4,
+     "note": "2020"
+    },
+    {
+     "name": "Baker Mayfield",
+     "tier": 4,
+     "note": "2024"
+    },
+    {
+     "name": "Andrew Luck",
+     "tier": 5,
+     "note": "2014"
+    }
+   ]
+  },
+  {
+   "id": "rush-1500",
+   "category": "Season stats",
+   "answerKind": "player",
+   "text": "Players who rushed for 1,500+ yards in a season (1999–2025)",
+   "hint": "Regular season only.",
+   "answers": [
+    {
+     "name": "Adrian Peterson",
+     "tier": 1,
+     "note": "2008, 2012"
+    },
+    {
+     "name": "LaDainian Tomlinson",
+     "tier": 1,
+     "note": "2002, 2003, 2006"
+    },
+    {
+     "name": "Derrick Henry",
+     "tier": 1,
+     "note": "5 seasons, 2019–2025"
+    },
+    {
+     "name": "Frank Gore",
+     "tier": 1,
+     "note": "2006"
+    },
+    {
+     "name": "LeSean McCoy",
+     "tier": 1,
+     "note": "2013"
+    },
+    {
+     "name": "Ezekiel Elliott",
+     "tier": 1,
+     "note": "2016"
+    },
+    {
+     "name": "Marshawn Lynch",
+     "tier": 1,
+     "note": "2012"
+    },
+    {
+     "name": "Saquon Barkley",
+     "tier": 1,
+     "note": "2024"
+    },
+    {
+     "name": "Edgerrin James",
+     "tier": 2,
+     "note": "1999, 2000, 2004, 2005"
+    },
+    {
+     "name": "Josh Jacobs",
+     "tier": 2,
+     "note": "2022"
+    },
+    {
+     "name": "Steven Jackson",
+     "tier": 2,
+     "note": "2006"
+    },
+    {
+     "name": "Jonathan Taylor",
+     "tier": 2,
+     "note": "2021, 2025"
+    },
+    {
+     "name": "Chris Johnson",
+     "tier": 2,
+     "note": "2009"
+    },
+    {
+     "name": "James Cook",
+     "tier": 2,
+     "note": "2025"
+    },
+    {
+     "name": "Ricky Williams",
+     "tier": 3,
+     "note": "2002"
+    },
+    {
+     "name": "Nick Chubb",
+     "tier": 3,
+     "note": "2022"
+    },
+    {
+     "name": "Clinton Portis",
+     "tier": 3,
+     "note": "2002, 2003, 2005"
+    },
+    {
+     "name": "Curtis Martin",
+     "tier": 3,
+     "note": "2001, 2004"
+    },
+    {
+     "name": "Dalvin Cook",
+     "tier": 3,
+     "note": "2020"
+    },
+    {
+     "name": "Jamaal Charles",
+     "tier": 3,
+     "note": "2012"
+    },
+    {
+     "name": "Maurice Jones-Drew",
+     "tier": 3,
+     "note": "2011"
+    },
+    {
+     "name": "Tiki Barber",
+     "tier": 3,
+     "note": "2004, 2005, 2006"
+    },
+    {
+     "name": "Fred Taylor",
+     "tier": 3,
+     "note": "2003"
+    },
+    {
+     "name": "Arian Foster",
+     "tier": 3,
+     "note": "2010"
+    },
+    {
+     "name": "Shaun Alexander",
+     "tier": 4,
+     "note": "2004, 2005"
+    },
+    {
+     "name": "DeAngelo Williams",
+     "tier": 4,
+     "note": "2008"
+    },
+    {
+     "name": "DeMarco Murray",
+     "tier": 4,
+     "note": "2014"
+    },
+    {
+     "name": "Jamal Lewis",
+     "tier": 4,
+     "note": "2003"
+    },
+    {
+     "name": "Ahman Green",
+     "tier": 4,
+     "note": "2003"
+    },
+    {
+     "name": "Larry Johnson",
+     "tier": 4,
+     "note": "2005, 2006"
+    },
+    {
+     "name": "Corey Dillon",
+     "tier": 4,
+     "note": "2004"
+    },
+    {
+     "name": "Michael Turner",
+     "tier": 4,
+     "note": "2008"
+    },
+    {
+     "name": "Eddie George",
+     "tier": 4,
+     "note": "2000"
+    },
+    {
+     "name": "Priest Holmes",
+     "tier": 4,
+     "note": "2001, 2002"
+    },
+    {
+     "name": "Alfred Morris",
+     "tier": 4,
+     "note": "2012"
+    },
+    {
+     "name": "Deuce McAllister",
+     "tier": 4,
+     "note": "2003"
+    },
+    {
+     "name": "Robert Smith",
+     "tier": 5,
+     "note": "2000"
+    }
+   ]
+  },
+  {
+   "id": "rec-1500",
+   "category": "Season stats",
+   "answerKind": "player",
+   "text": "Players with 1,500+ receiving yards in a season (1999–2025)",
+   "hint": "Regular season only.",
+   "answers": [
+    {
+     "name": "Tyreek Hill",
+     "tier": 1,
+     "note": "2022, 2023"
+    },
+    {
+     "name": "Davante Adams",
+     "tier": 1,
+     "note": "2021, 2022"
+    },
+    {
+     "name": "DeAndre Hopkins",
+     "tier": 1,
+     "note": "2015, 2018"
+    },
+    {
+     "name": "Randy Moss",
+     "tier": 1,
+     "note": "2003"
+    },
+    {
+     "name": "Mike Evans",
+     "tier": 1,
+     "note": "2018"
+    },
+    {
+     "name": "Antonio Brown",
+     "tier": 1,
+     "note": "2014, 2015, 2017"
+    },
+    {
+     "name": "Calvin Johnson",
+     "tier": 1,
+     "note": "2011, 2012"
+    },
+    {
+     "name": "Justin Jefferson",
+     "tier": 1,
+     "note": "2021, 2022, 2024"
+    },
+    {
+     "name": "Ja'Marr Chase",
+     "tier": 1,
+     "note": "2024"
+    },
+    {
+     "name": "Andre Johnson",
+     "tier": 2,
+     "note": "2008, 2009, 2012"
+    },
+    {
+     "name": "Julio Jones",
+     "tier": 2,
+     "note": "2014, 2015, 2018"
+    },
+    {
+     "name": "Stefon Diggs",
+     "tier": 2,
+     "note": "2020"
+    },
+    {
+     "name": "Marvin Harrison",
+     "tier": 2,
+     "note": "1999, 2001, 2002"
+    },
+    {
+     "name": "CeeDee Lamb",
+     "tier": 2,
+     "note": "2023"
+    },
+    {
+     "name": "Cooper Kupp",
+     "tier": 2,
+     "note": "2021"
+    },
+    {
+     "name": "Amon-Ra St. Brown",
+     "tier": 2,
+     "note": "2023"
+    },
+    {
+     "name": "Puka Nacua",
+     "tier": 2,
+     "note": "2025"
+    },
+    {
+     "name": "Jaxon Smith-Njigba",
+     "tier": 2,
+     "note": "2025"
+    },
+    {
+     "name": "Steve Smith Sr.",
+     "tier": 3,
+     "note": "2005"
+    },
+    {
+     "name": "Reggie Wayne",
+     "tier": 3,
+     "note": "2007"
+    },
+    {
+     "name": "Brandon Marshall",
+     "tier": 3,
+     "note": "2012, 2015"
+    },
+    {
+     "name": "Demaryius Thomas",
+     "tier": 3,
+     "note": "2014"
+    },
+    {
+     "name": "Torry Holt",
+     "tier": 3,
+     "note": "2000, 2003"
+    },
+    {
+     "name": "Josh Gordon",
+     "tier": 3,
+     "note": "2013"
+    },
+    {
+     "name": "Victor Cruz",
+     "tier": 3,
+     "note": "2011"
+    },
+    {
+     "name": "Michael Thomas",
+     "tier": 4,
+     "note": "2019"
+    },
+    {
+     "name": "Wes Welker",
+     "tier": 4,
+     "note": "2011"
+    },
+    {
+     "name": "Jordy Nelson",
+     "tier": 4,
+     "note": "2014"
+    },
+    {
+     "name": "Jimmy Smith",
+     "tier": 4,
+     "note": "1999"
+    },
+    {
+     "name": "Rod Smith",
+     "tier": 4,
+     "note": "2000"
+    },
+    {
+     "name": "David Boston",
+     "tier": 5,
+     "note": "2001"
+    }
+   ]
+  },
+  {
+   "id": "rec-15td",
+   "category": "Season stats",
+   "answerKind": "player",
+   "text": "Players who caught 15+ touchdowns in a season (1999–2025)",
+   "hint": "Regular season only.",
+   "answers": [
+    {
+     "name": "Tyreek Hill",
+     "tier": 1,
+     "note": "2020"
+    },
+    {
+     "name": "Randy Moss",
+     "tier": 1,
+     "note": "2000, 2003, 2007"
+    },
+    {
+     "name": "Terrell Owens",
+     "tier": 1,
+     "note": "2001, 2007"
+    },
+    {
+     "name": "Antonio Brown",
+     "tier": 1,
+     "note": "2018"
+    },
+    {
+     "name": "Calvin Johnson",
+     "tier": 1,
+     "note": "2011"
+    },
+    {
+     "name": "Rob Gronkowski",
+     "tier": 1,
+     "note": "2011"
+    },
+    {
+     "name": "Ja'Marr Chase",
+     "tier": 1,
+     "note": "2024"
+    },
+    {
+     "name": "Davante Adams",
+     "tier": 2,
+     "note": "2020"
+    },
+    {
+     "name": "Cooper Kupp",
+     "tier": 2,
+     "note": "2021"
+    },
+    {
+     "name": "Dez Bryant",
+     "tier": 2,
+     "note": "2014"
+    },
+    {
+     "name": "Marvin Harrison",
+     "tier": 3,
+     "note": "2001, 2004"
+    },
+    {
+     "name": "Jimmy Graham",
+     "tier": 3,
+     "note": "2013"
+    },
+    {
+     "name": "Jordy Nelson",
+     "tier": 4,
+     "note": "2011"
+    },
+    {
+     "name": "Muhsin Muhammad",
+     "tier": 4,
+     "note": "2004"
+    },
+    {
+     "name": "Dwayne Bowe",
+     "tier": 4,
+     "note": "2010"
+    },
+    {
+     "name": "Braylon Edwards",
+     "tier": 5,
+     "note": "2007"
+    }
+   ]
+  },
+  {
+   "id": "sacks-16",
+   "category": "Season stats",
+   "answerKind": "player",
+   "text": "Players with 16 or more sacks in a season (2004–2025)",
+   "hint": "Regular season only.",
+   "answers": [
+    {
+     "name": "Von Miller",
+     "tier": 1,
+     "note": "2012"
+    },
+    {
+     "name": "Myles Garrett",
+     "tier": 1,
+     "note": "2021, 2022, 2025"
+    },
+    {
+     "name": "T.J. Watt",
+     "tier": 1,
+     "note": "2021, 2023"
+    },
+    {
+     "name": "Aaron Donald",
+     "tier": 1,
+     "note": "2018"
+    },
+    {
+     "name": "J.J. Watt",
+     "tier": 1,
+     "note": "2012, 2014, 2015, 2018"
+    },
+    {
+     "name": "Nick Bosa",
+     "tier": 1,
+     "note": "2022"
+    },
+    {
+     "name": "DeMarcus Ware",
+     "tier": 2,
+     "note": "2008, 2011"
+    },
+    {
+     "name": "Khalil Mack",
+     "tier": 2,
+     "note": "2023"
+    },
+    {
+     "name": "Jared Allen",
+     "tier": 2,
+     "note": "2011"
+    },
+    {
+     "name": "Dwight Freeney",
+     "tier": 2,
+     "note": "2004"
+    },
+    {
+     "name": "Danielle Hunter",
+     "tier": 2,
+     "note": "2023"
+    },
+    {
+     "name": "James Harrison",
+     "tier": 2,
+     "note": "2008"
+    },
+    {
+     "name": "Chandler Jones",
+     "tier": 3,
+     "note": "2017, 2019"
+    },
+    {
+     "name": "John Abraham",
+     "tier": 3,
+     "note": "2008"
+    },
+    {
+     "name": "Jason Pierre-Paul",
+     "tier": 3,
+     "note": "2011"
+    },
+    {
+     "name": "Justin Houston",
+     "tier": 3,
+     "note": "2014"
+    },
+    {
+     "name": "Robert Mathis",
+     "tier": 3,
+     "note": "2013"
+    },
+    {
+     "name": "Robert Quinn",
+     "tier": 3,
+     "note": "2013, 2021"
+    },
+    {
+     "name": "Elvis Dumervil",
+     "tier": 3,
+     "note": "2009, 2014"
+    },
+    {
+     "name": "Shaquil Barrett",
+     "tier": 3,
+     "note": "2019"
+    },
+    {
+     "name": "Aldon Smith",
+     "tier": 3,
+     "note": "2012"
+    },
+    {
+     "name": "Shawne Merriman",
+     "tier": 3,
+     "note": "2006"
+    },
+    {
+     "name": "Trey Hendrickson",
+     "tier": 4,
+     "note": "2023, 2024"
+    },
+    {
+     "name": "Joey Porter",
+     "tier": 4,
+     "note": "2008"
+    },
+    {
+     "name": "Brian Burns",
+     "tier": 4,
+     "note": "2025"
+    },
+    {
+     "name": "Haason Reddick",
+     "tier": 4,
+     "note": "2022"
+    },
+    {
+     "name": "Josh Hines-Allen",
+     "tier": 4,
+     "note": "2023"
+    },
+    {
+     "name": "Jason Babin",
+     "tier": 4,
+     "note": "2011"
+    },
+    {
+     "name": "Derrick Burgess",
+     "tier": 5,
+     "note": "2005"
+    }
+   ]
+  },
+  {
+   "id": "int-8",
+   "category": "Season stats",
+   "answerKind": "player",
+   "text": "Players with 8 or more interceptions in a season (2004–2025)",
+   "hint": "Regular season only.",
+   "answers": [
+    {
+     "name": "Champ Bailey",
+     "tier": 1,
+     "note": "2005, 2006"
+    },
+    {
+     "name": "Ed Reed",
+     "tier": 1,
+     "note": "2004, 2008, 2010"
+    },
+    {
+     "name": "Charles Woodson",
+     "tier": 1,
+     "note": "2006, 2009"
+    },
+    {
+     "name": "Richard Sherman",
+     "tier": 1,
+     "note": "2012, 2013"
+    },
+    {
+     "name": "Trevon Diggs",
+     "tier": 1,
+     "note": "2021"
+    },
+    {
+     "name": "Darren Sharper",
+     "tier": 2,
+     "note": "2005, 2009"
+    },
+    {
+     "name": "Kevin Byard",
+     "tier": 2,
+     "note": "2017"
+    },
+    {
+     "name": "Darius Slay",
+     "tier": 2,
+     "note": "2017"
+    },
+    {
+     "name": "Ty Law",
+     "tier": 2,
+     "note": "2005"
+    },
+    {
+     "name": "Xavien Howard",
+     "tier": 2,
+     "note": "2020"
+    },
+    {
+     "name": "Marcus Peters",
+     "tier": 2,
+     "note": "2015"
+    },
+    {
+     "name": "DaRon Bland",
+     "tier": 2,
+     "note": "2023"
+    },
+    {
+     "name": "Asante Samuel",
+     "tier": 3,
+     "note": "2006, 2009"
+    },
+    {
+     "name": "Nnamdi Asomugha",
+     "tier": 3,
+     "note": "2006"
+    },
+    {
+     "name": "Antonio Cromartie",
+     "tier": 3,
+     "note": "2007"
+    },
+    {
+     "name": "Reggie Nelson",
+     "tier": 3,
+     "note": "2015"
+    },
+    {
+     "name": "Rashean Mathis",
+     "tier": 3,
+     "note": "2006"
+    },
+    {
+     "name": "Xavier McKinney",
+     "tier": 3,
+     "note": "2024"
+    },
+    {
+     "name": "Jairus Byrd",
+     "tier": 4,
+     "note": "2009"
+    },
+    {
+     "name": "Deltha O'Neal",
+     "tier": 4,
+     "note": "2005"
+    },
+    {
+     "name": "Walt Harris",
+     "tier": 4,
+     "note": "2006"
+    },
+    {
+     "name": "Kerby Joseph",
+     "tier": 4,
+     "note": "2024"
+    },
+    {
+     "name": "Tim Jennings",
+     "tier": 4,
+     "note": "2012"
+    },
+    {
+     "name": "Tory James",
+     "tier": 4,
+     "note": "2004"
+    },
+    {
+     "name": "J.C. Jackson",
+     "tier": 4,
+     "note": "2020, 2021"
+    },
+    {
+     "name": "Oshiomogho Atogwe",
+     "tier": 4,
+     "note": "2007"
+    },
+    {
+     "name": "Nathan Vasher",
+     "tier": 4,
+     "note": "2005"
+    },
+    {
+     "name": "Stevie Brown",
+     "tier": 5,
+     "note": "2012"
+    }
+   ]
+  },
+  {
+   "id": "fg-35",
+   "category": "Season stats",
+   "answerKind": "player",
+   "text": "Kickers who made 35+ field goals in a season (1999–2025)",
+   "hint": "Regular season only.",
+   "answers": [
+    {
+     "name": "Stephen Gostkowski",
+     "tier": 1,
+     "note": "2008, 2013, 2014, 2017"
+    },
+    {
+     "name": "Greg Zuerlein",
+     "tier": 1,
+     "note": "2017, 2023"
+    },
+    {
+     "name": "Justin Tucker",
+     "tier": 1,
+     "note": "5 seasons, 2013–2022"
+    },
+    {
+     "name": "Adam Vinatieri",
+     "tier": 1,
+     "note": "2013"
+    },
+    {
+     "name": "Harrison Butker",
+     "tier": 1,
+     "note": "2017"
+    },
+    {
+     "name": "Brandon Aubrey",
+     "tier": 1,
+     "note": "2023, 2024, 2025"
+    },
+    {
+     "name": "Nick Folk",
+     "tier": 2,
+     "note": "2021"
+    },
+    {
+     "name": "Robbie Gould",
+     "tier": 2,
+     "note": "2017"
+    },
+    {
+     "name": "Chris Boswell",
+     "tier": 2,
+     "note": "2017, 2021, 2024"
+    },
+    {
+     "name": "Jason Myers",
+     "tier": 2,
+     "note": "2023, 2025"
+    },
+    {
+     "name": "Daniel Carlson",
+     "tier": 2,
+     "note": "2021"
+    },
+    {
+     "name": "Jason Sanders",
+     "tier": 3,
+     "note": "2020, 2024"
+    },
+    {
+     "name": "David Akers",
+     "tier": 3,
+     "note": "2011"
+    },
+    {
+     "name": "Ka'imi Fairbairn",
+     "tier": 3,
+     "note": "2018, 2024, 2025"
+    },
+    {
+     "name": "Ryan Succop",
+     "tier": 3,
+     "note": "2017"
+    },
+    {
+     "name": "Cairo Santos",
+     "tier": 3,
+     "note": "2023"
+    },
+    {
+     "name": "Jay Feely",
+     "tier": 3,
+     "note": "2005"
+    },
+    {
+     "name": "Matt Stover",
+     "tier": 4,
+     "note": "2000"
+    },
+    {
+     "name": "Neil Rackers",
+     "tier": 4,
+     "note": "2005"
+    },
+    {
+     "name": "Olindo Mare",
+     "tier": 4,
+     "note": "1999"
+    },
+    {
+     "name": "Blair Walsh",
+     "tier": 4,
+     "note": "2012"
+    },
+    {
+     "name": "John Carney",
+     "tier": 4,
+     "note": "2008"
+    },
+    {
+     "name": "Younghoe Koo",
+     "tier": 4,
+     "note": "2020"
+    },
+    {
+     "name": "Rob Bironas",
+     "tier": 4,
+     "note": "2007"
+    },
+    {
+     "name": "Cameron Dicker",
+     "tier": 4,
+     "note": "2024, 2025"
+    },
+    {
+     "name": "Nick Novak",
+     "tier": 4,
+     "note": "2016"
+    },
+    {
+     "name": "Jeff Wilkins",
+     "tier": 4,
+     "note": "2003"
+    },
+    {
+     "name": "Mike Vanderjagt",
+     "tier": 4,
+     "note": "2003"
+    },
+    {
+     "name": "Caleb Sturgis",
+     "tier": 5,
+     "note": "2016"
+    }
+   ]
+  },
+  {
+   "id": "te-1000",
+   "category": "Season stats",
+   "answerKind": "player",
+   "text": "Tight ends with a 1,000-yard receiving season (1999–2025)",
+   "hint": "Regular season only.",
+   "answers": [
+    {
+     "name": "Travis Kelce",
+     "tier": 1,
+     "note": "7 seasons, 2016–2022"
+    },
+    {
+     "name": "Tony Gonzalez",
+     "tier": 1,
+     "note": "2000, 2004, 2007, 2008"
+    },
+    {
+     "name": "Jason Witten",
+     "tier": 1,
+     "note": "2007, 2009, 2010, 2012"
+    },
+    {
+     "name": "Rob Gronkowski",
+     "tier": 1,
+     "note": "2011, 2014, 2015, 2017"
+    },
+    {
+     "name": "George Kittle",
+     "tier": 2,
+     "note": "2018, 2019, 2023, 2024"
+    },
+    {
+     "name": "Jimmy Graham",
+     "tier": 2,
+     "note": "2011, 2013"
+    },
+    {
+     "name": "Antonio Gates",
+     "tier": 2,
+     "note": "2005, 2009"
+    },
+    {
+     "name": "Trey McBride",
+     "tier": 2,
+     "note": "2024, 2025"
+    },
+    {
+     "name": "Brock Bowers",
+     "tier": 2,
+     "note": "2024"
+    },
+    {
+     "name": "Zach Ertz",
+     "tier": 3,
+     "note": "2018"
+    },
+    {
+     "name": "Greg Olsen",
+     "tier": 3,
+     "note": "2014, 2015, 2016"
+    },
+    {
+     "name": "Mark Andrews",
+     "tier": 3,
+     "note": "2021"
+    },
+    {
+     "name": "Delanie Walker",
+     "tier": 3,
+     "note": "2015"
+    },
+    {
+     "name": "Kyle Pitts",
+     "tier": 3,
+     "note": "2021"
+    },
+    {
+     "name": "Dallas Clark",
+     "tier": 4,
+     "note": "2009"
+    },
+    {
+     "name": "Darren Waller",
+     "tier": 4,
+     "note": "2019, 2020"
+    },
+    {
+     "name": "Kellen Winslow II",
+     "tier": 4,
+     "note": "2007"
+    },
+    {
+     "name": "Gary Barnidge",
+     "tier": 5,
+     "note": "2015"
+    }
+   ]
+  },
+  {
+   "id": "qb-rush-600",
+   "category": "Season stats",
+   "answerKind": "player",
+   "text": "Quarterbacks who rushed for 600+ yards in a season (1999–2025)",
+   "hint": "Regular season only.",
+   "answers": [
+    {
+     "name": "Russell Wilson",
+     "tier": 1,
+     "note": "2014"
+    },
+    {
+     "name": "Lamar Jackson",
+     "tier": 1,
+     "note": "7 seasons, 2018–2024"
+    },
+    {
+     "name": "Josh Allen",
+     "tier": 1,
+     "note": "2018, 2021, 2022"
+    },
+    {
+     "name": "Cam Newton",
+     "tier": 1,
+     "note": "2011, 2012, 2015, 2017"
+    },
+    {
+     "name": "Michael Vick",
+     "tier": 1,
+     "note": "5 seasons, 2002–2010"
+    },
+    {
+     "name": "Jalen Hurts",
+     "tier": 1,
+     "note": "2021, 2022, 2023, 2024"
+    },
+    {
+     "name": "Robert Griffin III",
+     "tier": 2,
+     "note": "2012"
+    },
+    {
+     "name": "Jayden Daniels",
+     "tier": 2,
+     "note": "2024"
+    },
+    {
+     "name": "Kyler Murray",
+     "tier": 3,
+     "note": "2020"
+    },
+    {
+     "name": "Colin Kaepernick",
+     "tier": 3,
+     "note": "2014"
+    },
+    {
+     "name": "Tim Tebow",
+     "tier": 3,
+     "note": "2011"
+    },
+    {
+     "name": "Donovan McNabb",
+     "tier": 4,
+     "note": "2000"
+    },
+    {
+     "name": "Daniel Jones",
+     "tier": 4,
+     "note": "2022"
+    },
+    {
+     "name": "Justin Fields",
+     "tier": 4,
+     "note": "2022, 2023"
+    },
+    {
+     "name": "Daunte Culpepper",
+     "tier": 5,
+     "note": "2002"
+    }
+   ]
+  },
+  {
+   "id": "rb-rec-700",
+   "category": "Season stats",
+   "answerKind": "player",
+   "text": "Running backs with 700+ receiving yards in a season (1999–2025)",
+   "hint": "Regular season only.",
+   "answers": [
+    {
+     "name": "LaDainian Tomlinson",
+     "tier": 1,
+     "note": "2003"
+    },
+    {
+     "name": "Christian McCaffrey",
+     "tier": 1,
+     "note": "2018, 2019, 2022, 2025"
+    },
+    {
+     "name": "Alvin Kamara",
+     "tier": 1,
+     "note": "2017, 2018, 2020"
+    },
+    {
+     "name": "Saquon Barkley",
+     "tier": 1,
+     "note": "2018"
+    },
+    {
+     "name": "Steven Jackson",
+     "tier": 2,
+     "note": "2006"
+    },
+    {
+     "name": "Marshall Faulk",
+     "tier": 2,
+     "note": "1999, 2000, 2001"
+    },
+    {
+     "name": "Matt Forte",
+     "tier": 2,
+     "note": "2014"
+    },
+    {
+     "name": "Todd Gurley",
+     "tier": 2,
+     "note": "2017"
+    },
+    {
+     "name": "Bijan Robinson",
+     "tier": 2,
+     "note": "2025"
+    },
+    {
+     "name": "Le'Veon Bell",
+     "tier": 3,
+     "note": "2014"
+    },
+    {
+     "name": "Austin Ekeler",
+     "tier": 3,
+     "note": "2019, 2022"
+    },
+    {
+     "name": "Tiki Barber",
+     "tier": 3,
+     "note": "2000"
+    },
+    {
+     "name": "Brian Westbrook",
+     "tier": 3,
+     "note": "2004, 2007"
+    },
+    {
+     "name": "Darren Sproles",
+     "tier": 3,
+     "note": "2011"
+    },
+    {
+     "name": "Ray Rice",
+     "tier": 4,
+     "note": "2009, 2011"
+    },
+    {
+     "name": "David Johnson",
+     "tier": 4,
+     "note": "2016"
+    },
+    {
+     "name": "Reggie Bush",
+     "tier": 4,
+     "note": "2006"
+    },
+    {
+     "name": "Charlie Garner",
+     "tier": 4,
+     "note": "2002"
+    },
+    {
+     "name": "James White",
+     "tier": 4,
+     "note": "2018"
+    },
+    {
+     "name": "Danny Woodhead",
+     "tier": 4,
+     "note": "2015"
+    },
+    {
+     "name": "Tarik Cohen",
+     "tier": 4,
+     "note": "2018"
+    },
+    {
+     "name": "Richie Anderson",
+     "tier": 5,
+     "note": "2000"
+    }
+   ]
+  },
+  {
+   "id": "nonqb-pass-td",
+   "category": "Wrong guy, right play",
+   "answerKind": "player",
+   "text": "Non-quarterbacks who threw a touchdown pass (2001–2025)",
+   "hint": "Receivers, backs, kickers, punters… regular season only.",
+   "answers": [
+    {
+     "name": "LaDainian Tomlinson",
+     "tier": 1,
+     "note": "2003, 2005, 2006, 2007"
+    },
+    {
+     "name": "Derrick Henry",
+     "tier": 1,
+     "note": "2021, 2022, 2023"
+    },
+    {
+     "name": "Randy Moss",
+     "tier": 1,
+     "note": "2002"
+    },
+    {
+     "name": "DeAndre Hopkins",
+     "tier": 1,
+     "note": "2019"
+    },
+    {
+     "name": "Christian McCaffrey",
+     "tier": 1,
+     "note": "2018, 2022"
+    },
+    {
+     "name": "Antonio Brown",
+     "tier": 1,
+     "note": "2014"
+    },
+    {
+     "name": "Marshawn Lynch",
+     "tier": 1,
+     "note": "2007"
+    },
+    {
+     "name": "Steven Jackson",
+     "tier": 1,
+     "note": "2007"
+    },
+    {
+     "name": "Odell Beckham Jr.",
+     "tier": 1,
+     "note": "2018"
+    },
+    {
+     "name": "Maurice Jones-Drew",
+     "tier": 1,
+     "note": "2013"
+    },
+    {
+     "name": "Curtis Martin",
+     "tier": 1,
+     "note": "2001"
+    },
+    {
+     "name": "Amon-Ra St. Brown",
+     "tier": 1,
+     "note": "2024"
+    },
+    {
+     "name": "Clinton Portis",
+     "tier": 1,
+     "note": "2004, 2005, 2007"
+    },
+    {
+     "name": "Dez Bryant",
+     "tier": 1,
+     "note": "2016"
+    },
+    {
+     "name": "Adam Vinatieri",
+     "tier": 1,
+     "note": "2004"
+    },
+    {
+     "name": "Larry Fitzgerald",
+     "tier": 2,
+     "note": "2018"
+    },
+    {
+     "name": "Keenan Allen",
+     "tier": 2,
+     "note": "2023"
+    },
+    {
+     "name": "Brian Westbrook",
+     "tier": 2,
+     "note": "2002"
+    },
+    {
+     "name": "Jerome Bettis",
+     "tier": 2,
+     "note": "2001, 2004"
+    },
+    {
+     "name": "Jarvis Landry",
+     "tier": 2,
+     "note": "2020"
+    },
+    {
+     "name": "Emmanuel Sanders",
+     "tier": 2,
+     "note": "2018, 2019"
+    },
+    {
+     "name": "DeMarco Murray",
+     "tier": 2,
+     "note": "2016"
+    },
+    {
+     "name": "David Montgomery",
+     "tier": 2,
+     "note": "2024, 2025"
+    },
+    {
+     "name": "Ahman Green",
+     "tier": 2,
+     "note": "2004"
+    },
+    {
+     "name": "Deebo Samuel",
+     "tier": 2,
+     "note": "2021"
+    },
+    {
+     "name": "Ray Rice",
+     "tier": 2,
+     "note": "2011"
+    },
+    {
+     "name": "Larry Johnson",
+     "tier": 2,
+     "note": "2008"
+    },
+    {
+     "name": "Golden Tate",
+     "tier": 2,
+     "note": "2012"
+    },
+    {
+     "name": "Courtland Sutton",
+     "tier": 2,
+     "note": "2024"
+    },
+    {
+     "name": "Arian Foster",
+     "tier": 2,
+     "note": "2014"
+    },
+    {
+     "name": "Ronnie Brown",
+     "tier": 2,
+     "note": "2008, 2009"
+    },
+    {
+     "name": "Julian Edelman",
+     "tier": 2,
+     "note": "2019"
+    },
+    {
+     "name": "Darren McFadden",
+     "tier": 2,
+     "note": "2013"
+    },
+    {
+     "name": "Deuce McAllister",
+     "tier": 2,
+     "note": "2001"
+    },
+    {
+     "name": "Taysom Hill",
+     "tier": 2,
+     "note": "5 seasons, 2020–2025"
+    },
+    {
+     "name": "Mohamed Sanu",
+     "tier": 2,
+     "note": "2012, 2014, 2017, 2018"
+    },
+    {
+     "name": "Antwaan Randle El",
+     "tier": 2,
+     "note": "5 seasons, 2004–2010"
+    },
+    {
+     "name": "Emmitt Smith",
+     "tier": 3,
+     "note": "2004"
+    },
+    {
+     "name": "DJ Moore",
+     "tier": 3,
+     "note": "2025"
+    },
+    {
+     "name": "Joseph Addai",
+     "tier": 3,
+     "note": "2009"
+    },
+    {
+     "name": "Jakobi Meyers",
+     "tier": 3,
+     "note": "2020, 2023"
+    },
+    {
+     "name": "Doug Baldwin",
+     "tier": 3,
+     "note": "2016"
+    },
+    {
+     "name": "Chester Taylor",
+     "tier": 3,
+     "note": "2008"
+    },
+    {
+     "name": "Jamison Crowder",
+     "tier": 3,
+     "note": "2020"
+    },
+    {
+     "name": "Danny Amendola",
+     "tier": 3,
+     "note": "2018, 2019"
+    },
+    {
+     "name": "Breece Hall",
+     "tier": 3,
+     "note": "2025"
+    },
+    {
+     "name": "Cole Beasley",
+     "tier": 3,
+     "note": "2020"
+    },
+    {
+     "name": "Dontari Poe",
+     "tier": 3,
+     "note": "2016"
+    },
+    {
+     "name": "Kenny Stills",
+     "tier": 3,
+     "note": "2018"
+    },
+    {
+     "name": "Kendrick Bourne",
+     "tier": 3,
+     "note": "2021"
+    },
+    {
+     "name": "Marty Booker",
+     "tier": 3,
+     "note": "2001, 2002"
+    },
+    {
+     "name": "Jerick McKinnon",
+     "tier": 3,
+     "note": "2023"
+    },
+    {
+     "name": "John Brown",
+     "tier": 3,
+     "note": "2019"
+    },
+    {
+     "name": "Jabar Gaffney",
+     "tier": 3,
+     "note": "2002"
+    },
+    {
+     "name": "Matt Prater",
+     "tier": 3,
+     "note": "2018"
+    },
+    {
+     "name": "Tarik Cohen",
+     "tier": 3,
+     "note": "2017, 2018"
+    },
+    {
+     "name": "Bubba Franks",
+     "tier": 3,
+     "note": "2002"
+    },
+    {
+     "name": "Mark Clayton",
+     "tier": 3,
+     "note": "2008"
+    },
+    {
+     "name": "Mewelde Moore",
+     "tier": 3,
+     "note": "2006, 2009"
+    },
+    {
+     "name": "Willie Snead",
+     "tier": 3,
+     "note": "2016"
+    },
+    {
+     "name": "Kevin Johnson",
+     "tier": 3,
+     "note": "2002"
+    },
+    {
+     "name": "Drew Bennett",
+     "tier": 3,
+     "note": "2004"
+    },
+    {
+     "name": "Johnny Hekker",
+     "tier": 3,
+     "note": "2012"
+    },
+    {
+     "name": "Kevin Byard",
+     "tier": 4,
+     "note": "2018"
+    },
+    {
+     "name": "Shane Lechler",
+     "tier": 4,
+     "note": "2011"
+    },
+    {
+     "name": "Devin Singletary",
+     "tier": 4,
+     "note": "2023"
+    },
+    {
+     "name": "Fred Jackson",
+     "tier": 4,
+     "note": "2009"
+    },
+    {
+     "name": "Chris Boswell",
+     "tier": 4,
+     "note": "2018"
+    },
+    {
+     "name": "David Patten",
+     "tier": 4,
+     "note": "2001"
+    },
+    {
+     "name": "Cam Akers",
+     "tier": 4,
+     "note": "2025"
+    },
+    {
+     "name": "David Akers",
+     "tier": 4,
+     "note": "2011"
+    },
+    {
+     "name": "Az-Zahir Hakim",
+     "tier": 4,
+     "note": "2001"
+    },
+    {
+     "name": "Brian Mitchell",
+     "tier": 4,
+     "note": "2002"
+    },
+    {
+     "name": "Josh Brown",
+     "tier": 4,
+     "note": "2009"
+    },
+    {
+     "name": "Rod Gardner",
+     "tier": 4,
+     "note": "2003"
+    },
+    {
+     "name": "Albert Wilson",
+     "tier": 4,
+     "note": "2018"
+    },
+    {
+     "name": "Earnest Graham",
+     "tier": 4,
+     "note": "2008, 2010"
+    },
+    {
+     "name": "Braxton Berrios",
+     "tier": 4,
+     "note": "2022"
+    },
+    {
+     "name": "Cecil Shorts",
+     "tier": 4,
+     "note": "2014, 2015"
+    },
+    {
+     "name": "Russell Gage",
+     "tier": 4,
+     "note": "2020"
+    },
+    {
+     "name": "Richie Anderson",
+     "tier": 4,
+     "note": "2004"
+    },
+    {
+     "name": "Chase Claypool",
+     "tier": 4,
+     "note": "2022"
+    },
+    {
+     "name": "Ryan Longwell",
+     "tier": 4,
+     "note": "2006"
+    },
+    {
+     "name": "Ken Dilger",
+     "tier": 4,
+     "note": "2001"
+    },
+    {
+     "name": "Marqise Lee",
+     "tier": 4,
+     "note": "2016"
+    },
+    {
+     "name": "Cedrick Wilson Jr.",
+     "tier": 4,
+     "note": "2020, 2024"
+    },
+    {
+     "name": "James Allen",
+     "tier": 4,
+     "note": "2002"
+    },
+    {
+     "name": "Isaiah McKenzie",
+     "tier": 4,
+     "note": "2020"
+    },
+    {
+     "name": "Brad Smith",
+     "tier": 4,
+     "note": "2010"
+    },
+    {
+     "name": "Pat O'Donnell",
+     "tier": 4,
+     "note": "2017"
+    },
+    {
+     "name": "Mohamed Massaquoi",
+     "tier": 4,
+     "note": "2010"
+    },
+    {
+     "name": "Adrian Peterson (Bears)",
+     "tier": 4,
+     "note": "2007"
+    },
+    {
+     "name": "Tony Fisher",
+     "tier": 4,
+     "note": "2004"
+    },
+    {
+     "name": "Brad Maynard",
+     "tier": 4,
+     "note": "2001, 2002"
+    },
+    {
+     "name": "Hunter Smith",
+     "tier": 4,
+     "note": "2009"
+    },
+    {
+     "name": "Freddie Mitchell",
+     "tier": 4,
+     "note": "2003"
+    },
+    {
+     "name": "Kevin Lockett",
+     "tier": 4,
+     "note": "2001, 2002"
+    },
+    {
+     "name": "Mark Bradley",
+     "tier": 4,
+     "note": "2008"
+    },
+    {
+     "name": "Cameron Meredith",
+     "tier": 4,
+     "note": "2016"
+    },
+    {
+     "name": "Antonio Andrews",
+     "tier": 4,
+     "note": "2015"
+    },
+    {
+     "name": "Gunner Olszewski",
+     "tier": 4,
+     "note": "2025"
+    },
+    {
+     "name": "Ace Sanders",
+     "tier": 4,
+     "note": "2013"
+    },
+    {
+     "name": "Mike James",
+     "tier": 4,
+     "note": "2013"
+    },
+    {
+     "name": "Tom Kennedy",
+     "tier": 4,
+     "note": "2021"
+    },
+    {
+     "name": "Brian Moorman",
+     "tier": 4,
+     "note": "2008, 2009"
+    },
+    {
+     "name": "Brandon Banks",
+     "tier": 4,
+     "note": "2011"
+    },
+    {
+     "name": "Tim Masthay",
+     "tier": 4,
+     "note": "2012"
+    },
+    {
+     "name": "Matt Haack",
+     "tier": 4,
+     "note": "2019"
+    },
+    {
+     "name": "Spencer Lanning",
+     "tier": 4,
+     "note": "2013"
+    },
+    {
+     "name": "Josh Miller",
+     "tier": 5,
+     "note": "2003"
+    }
+   ]
+  },
+  {
+   "id": "ol-rec-td",
+   "category": "Wrong guy, right play",
+   "answerKind": "player",
+   "text": "Offensive linemen who caught a touchdown pass (2000–2025)",
+   "hint": "Big-man touchdowns. Regular season only.",
+   "answers": [
+    {
+     "name": "Lane Johnson",
+     "tier": 1,
+     "note": "2021"
+    },
+    {
+     "name": "Andrew Whitworth",
+     "tier": 1,
+     "note": "2010"
+    },
+    {
+     "name": "Tristan Wirfs",
+     "tier": 1,
+     "note": "2025"
+    },
+    {
+     "name": "Jonathan Ogden",
+     "tier": 2,
+     "note": "2003"
+    },
+    {
+     "name": "Dion Dawkins",
+     "tier": 2,
+     "note": "2018, 2019"
+    },
+    {
+     "name": "Taylor Decker",
+     "tier": 2,
+     "note": "2018, 2021"
+    },
+    {
+     "name": "Eric Fisher",
+     "tier": 2,
+     "note": "2020"
+    },
+    {
+     "name": "Taylor Lewan",
+     "tier": 2,
+     "note": "2016"
+    },
+    {
+     "name": "Anthony Castonzo",
+     "tier": 2,
+     "note": "2014"
+    },
+    {
+     "name": "Andrew Thomas",
+     "tier": 2,
+     "note": "2021"
+    },
+    {
+     "name": "Jason Peters",
+     "tier": 2,
+     "note": "2005"
+    },
+    {
+     "name": "Jumbo Elliott",
+     "tier": 3,
+     "note": "2000"
+    },
+    {
+     "name": "Khalif Barnes",
+     "tier": 3,
+     "note": "2010"
+    },
+    {
+     "name": "Todd Herremans",
+     "tier": 3,
+     "note": "2008, 2010"
+    },
+    {
+     "name": "Dennis Kelly",
+     "tier": 3,
+     "note": "2019"
+    },
+    {
+     "name": "John St. Clair",
+     "tier": 3,
+     "note": "2007"
+    },
+    {
+     "name": "David Quessenberry",
+     "tier": 3,
+     "note": "2019"
+    },
+    {
+     "name": "Vederian Lowe",
+     "tier": 3,
+     "note": "2024"
+    },
+    {
+     "name": "Ty Sambrailo",
+     "tier": 3,
+     "note": "2019"
+    },
+    {
+     "name": "Guy Whimper",
+     "tier": 3,
+     "note": "2012"
+    },
+    {
+     "name": "Wanya Morris",
+     "tier": 3,
+     "note": "2024"
+    },
+    {
+     "name": "Donald Penn",
+     "tier": 3,
+     "note": "2010, 2013, 2014, 2016"
+    },
+    {
+     "name": "Dan Skipper",
+     "tier": 3,
+     "note": "2024"
+    },
+    {
+     "name": "Alejandro Villanueva",
+     "tier": 3,
+     "note": "2018"
+    },
+    {
+     "name": "Randall McDaniel",
+     "tier": 4,
+     "note": "2000"
+    },
+    {
+     "name": "Cooper Carlisle",
+     "tier": 4,
+     "note": "2003"
+    },
+    {
+     "name": "Danny Pinter",
+     "tier": 4,
+     "note": "2021"
+    },
+    {
+     "name": "Conor McDermott",
+     "tier": 4,
+     "note": "2021"
+    },
+    {
+     "name": "Mike Johnson",
+     "tier": 4,
+     "note": "2012"
+    },
+    {
+     "name": "Shaun O'Hara",
+     "tier": 4,
+     "note": "2001"
+    },
+    {
+     "name": "Terence Steele",
+     "tier": 4,
+     "note": "2021"
+    },
+    {
+     "name": "Kendall Lamm",
+     "tier": 4,
+     "note": "2020"
+    },
+    {
+     "name": "Trent Scott",
+     "tier": 4,
+     "note": "2024"
+    },
+    {
+     "name": "Leonard Wester",
+     "tier": 4,
+     "note": "2017"
+    },
+    {
+     "name": "D.J. Tialavea",
+     "tier": 4,
+     "note": "2016"
+    },
+    {
+     "name": "Tom Ashworth",
+     "tier": 5,
+     "note": "2005"
+    }
+   ]
+  },
+  {
+   "id": "def-off-td",
+   "category": "Wrong guy, right play",
+   "answerKind": "player",
+   "text": "Defensive players who scored a rushing or receiving touchdown (2000–2025)",
+   "hint": "Scored on offense or a fake — not a return. Regular season only.",
+   "answers": [
+    {
+     "name": "Jared Allen",
+     "tier": 1,
+     "note": "2007"
+    },
+    {
+     "name": "Brian Urlacher",
+     "tier": 1,
+     "note": "2001"
+    },
+    {
+     "name": "J.J. Watt",
+     "tier": 1,
+     "note": "2014"
+    },
+    {
+     "name": "Mike Vrabel",
+     "tier": 1,
+     "note": "6 seasons, 2002–2010"
+    },
+    {
+     "name": "Travis Hunter",
+     "tier": 1,
+     "note": "2025"
+    },
+    {
+     "name": "Warren Sapp",
+     "tier": 2,
+     "note": "2003"
+    },
+    {
+     "name": "Jeffery Simmons",
+     "tier": 2,
+     "note": "2023, 2025"
+    },
+    {
+     "name": "Kyle Williams",
+     "tier": 2,
+     "note": "2017"
+    },
+    {
+     "name": "Vita Vea",
+     "tier": 2,
+     "note": "2019"
+    },
+    {
+     "name": "B.J. Raji",
+     "tier": 2,
+     "note": "2011"
+    },
+    {
+     "name": "Champ Bailey",
+     "tier": 3,
+     "note": "2000"
+    },
+    {
+     "name": "Brian Dawkins",
+     "tier": 3,
+     "note": "2002"
+    },
+    {
+     "name": "Dontari Poe",
+     "tier": 3,
+     "note": "2015, 2016"
+    },
+    {
+     "name": "Sheldon Richardson",
+     "tier": 3,
+     "note": "2013"
+    },
+    {
+     "name": "Elandon Roberts",
+     "tier": 3,
+     "note": "2019"
+    },
+    {
+     "name": "Akiem Hicks",
+     "tier": 3,
+     "note": "2018"
+    },
+    {
+     "name": "Sam Hubbard",
+     "tier": 3,
+     "note": "2024"
+    },
+    {
+     "name": "Christian Wilkins",
+     "tier": 3,
+     "note": "2019, 2021"
+    },
+    {
+     "name": "Chris Hope",
+     "tier": 3,
+     "note": "2003"
+    },
+    {
+     "name": "Marcus Jones",
+     "tier": 4,
+     "note": "2022"
+    },
+    {
+     "name": "Marcus Coleman",
+     "tier": 4,
+     "note": "2000"
+    },
+    {
+     "name": "Ryan Denney",
+     "tier": 4,
+     "note": "2008, 2009"
+    },
+    {
+     "name": "Allen Rossum",
+     "tier": 4,
+     "note": "2008"
+    },
+    {
+     "name": "Javier Arenas",
+     "tier": 4,
+     "note": "2011"
+    },
+    {
+     "name": "Shaun Smith",
+     "tier": 4,
+     "note": "2010"
+    },
+    {
+     "name": "Mitch Unrein",
+     "tier": 4,
+     "note": "2012"
+    },
+    {
+     "name": "Dane Cruikshank",
+     "tier": 4,
+     "note": "2018"
+    },
+    {
+     "name": "Spencer Havner",
+     "tier": 5,
+     "note": "2009"
+    }
+   ]
+  },
+  {
+   "id": "first-overall",
+   "category": "Draft",
+   "answerKind": "player",
+   "text": "Players drafted first overall (1980–2026)",
+   "answers": [
+    {
+     "name": "Peyton Manning",
+     "tier": 1,
+     "note": "1998 · IND"
+    },
+    {
+     "name": "Matthew Stafford",
+     "tier": 1,
+     "note": "2009 · DET"
+    },
+    {
+     "name": "Myles Garrett",
+     "tier": 1,
+     "note": "2017 · CLE"
+    },
+    {
+     "name": "Eli Manning",
+     "tier": 1,
+     "note": "2004 · SD"
+    },
+    {
+     "name": "Cam Newton",
+     "tier": 1,
+     "note": "2011 · CAR"
+    },
+    {
+     "name": "Bruce Smith",
+     "tier": 1,
+     "note": "1985 · BUF"
+    },
+    {
+     "name": "Jared Goff",
+     "tier": 1,
+     "note": "2016 · LA"
+    },
+    {
+     "name": "Michael Vick",
+     "tier": 1,
+     "note": "2001 · ATL"
+    },
+    {
+     "name": "John Elway",
+     "tier": 1,
+     "note": "1983 · BAL"
+    },
+    {
+     "name": "Joe Burrow",
+     "tier": 1,
+     "note": "2020 · CIN"
+    },
+    {
+     "name": "Troy Aikman",
+     "tier": 1,
+     "note": "1989 · DAL"
+    },
+    {
+     "name": "Trevor Lawrence",
+     "tier": 1,
+     "note": "2021 · JAX"
+    },
+    {
+     "name": "Caleb Williams",
+     "tier": 1,
+     "note": "2024 · CHI"
+    },
+    {
+     "name": "Bo Jackson",
+     "tier": 1,
+     "note": "1986 · TB"
+    },
+    {
+     "name": "Alex Smith",
+     "tier": 2,
+     "note": "2005 · SF"
+    },
+    {
+     "name": "Carson Palmer",
+     "tier": 2,
+     "note": "2003 · CIN"
+    },
+    {
+     "name": "Baker Mayfield",
+     "tier": 2,
+     "note": "2018 · CLE"
+    },
+    {
+     "name": "Kyler Murray",
+     "tier": 2,
+     "note": "2019 · ARI"
+    },
+    {
+     "name": "Orlando Pace",
+     "tier": 2,
+     "note": "1997 · STL"
+    },
+    {
+     "name": "Jameis Winston",
+     "tier": 2,
+     "note": "2015 · TB"
+    },
+    {
+     "name": "Andrew Luck",
+     "tier": 2,
+     "note": "2012 · IND"
+    },
+    {
+     "name": "Bryce Young",
+     "tier": 2,
+     "note": "2023 · CAR"
+    },
+    {
+     "name": "Cam Ward",
+     "tier": 2,
+     "note": "2025 · TEN"
+    },
+    {
+     "name": "JaMarcus Russell",
+     "tier": 2,
+     "note": "2007 · OAK"
+    },
+    {
+     "name": "Fernando Mendoza",
+     "tier": 2,
+     "note": "2026 · LV"
+    },
+    {
+     "name": "Mario Williams",
+     "tier": 3,
+     "note": "2006 · HOU"
+    },
+    {
+     "name": "Jadeveon Clowney",
+     "tier": 3,
+     "note": "2014 · HOU"
+    },
+    {
+     "name": "Drew Bledsoe",
+     "tier": 3,
+     "note": "1993 · NE"
+    },
+    {
+     "name": "Keyshawn Johnson",
+     "tier": 3,
+     "note": "1996 · NYJ"
+    },
+    {
+     "name": "Jake Long",
+     "tier": 3,
+     "note": "2008 · MIA"
+    },
+    {
+     "name": "Irving Fryar",
+     "tier": 3,
+     "note": "1984 · NE"
+    },
+    {
+     "name": "Eric Fisher",
+     "tier": 3,
+     "note": "2013 · KC"
+    },
+    {
+     "name": "Vinny Testaverde",
+     "tier": 3,
+     "note": "1987 · TB"
+    },
+    {
+     "name": "Sam Bradford",
+     "tier": 3,
+     "note": "2010 · STL"
+    },
+    {
+     "name": "Ki-Jana Carter",
+     "tier": 3,
+     "note": "1995 · CIN"
+    },
+    {
+     "name": "David Carr",
+     "tier": 4,
+     "note": "2002 · HOU"
+    },
+    {
+     "name": "Billy Sims",
+     "tier": 4,
+     "note": "1980 · DET"
+    },
+    {
+     "name": "George Rogers",
+     "tier": 4,
+     "note": "1981 · NO"
+    },
+    {
+     "name": "Russell Maryland",
+     "tier": 4,
+     "note": "1991 · DAL"
+    },
+    {
+     "name": "Jeff George",
+     "tier": 4,
+     "note": "1990 · IND"
+    },
+    {
+     "name": "Dan Wilkinson",
+     "tier": 4,
+     "note": "1994 · CIN"
+    },
+    {
+     "name": "Travon Walker",
+     "tier": 4,
+     "note": "2022 · JAX"
+    },
+    {
+     "name": "Tim Couch",
+     "tier": 4,
+     "note": "1999 · CLE"
+    },
+    {
+     "name": "Kenneth Sims",
+     "tier": 4,
+     "note": "1982 · NE"
+    },
+    {
+     "name": "Courtney Brown",
+     "tier": 4,
+     "note": "2000 · CLE"
+    },
+    {
+     "name": "Aundray Bruce",
+     "tier": 4,
+     "note": "1988 · ATL"
+    },
+    {
+     "name": "Steve Emtman",
+     "tier": 5,
+     "note": "1992 · IND"
+    }
+   ]
+  },
+  {
+   "id": "mr-irrelevant",
+   "category": "Draft",
+   "answerKind": "player",
+   "text": "“Mr. Irrelevant” — the final pick of the NFL Draft (1999–2026)",
+   "answers": [
+    {
+     "name": "Brock Purdy",
+     "tier": 1,
+     "note": "2022 · SF"
+    },
+    {
+     "name": "Ryan Succop",
+     "tier": 1,
+     "note": "2009 · KC"
+    },
+    {
+     "name": "Tae Crowder",
+     "tier": 1,
+     "note": "2020 · NYG"
+    },
+    {
+     "name": "Grant Stuard",
+     "tier": 2,
+     "note": "2021 · TB"
+    },
+    {
+     "name": "David Vobora",
+     "tier": 2,
+     "note": "2008 · STL"
+    },
+    {
+     "name": "Desjuan Johnson",
+     "tier": 2,
+     "note": "2023 · LA"
+    },
+    {
+     "name": "Trey Quinn",
+     "tier": 2,
+     "note": "2018 · WAS"
+    },
+    {
+     "name": "Cheta Ozougwu",
+     "tier": 2,
+     "note": "2011 · HOU"
+    },
+    {
+     "name": "Chad Kelly",
+     "tier": 2,
+     "note": "2017 · DEN"
+    },
+    {
+     "name": "Ramzee Robinson",
+     "tier": 3,
+     "note": "2007 · DET"
+    },
+    {
+     "name": "Gerald Christian",
+     "tier": 3,
+     "note": "2015 · ARI"
+    },
+    {
+     "name": "Lonnie Ballentine",
+     "tier": 3,
+     "note": "2014 · HOU"
+    },
+    {
+     "name": "Kalan Reed",
+     "tier": 3,
+     "note": "2016 · TEN"
+    },
+    {
+     "name": "Kobee Minor",
+     "tier": 3,
+     "note": "2025 · NE"
+    },
+    {
+     "name": "Justice Cunningham",
+     "tier": 3,
+     "note": "2013 · IND"
+    },
+    {
+     "name": "Ahmad Miller",
+     "tier": 3,
+     "note": "2002 · HOU"
+    },
+    {
+     "name": "Red Murdock",
+     "tier": 3,
+     "note": "2026 · DEN"
+    },
+    {
+     "name": "Mike Green",
+     "tier": 4,
+     "note": "2000 · CHI"
+    },
+    {
+     "name": "Jim Finn",
+     "tier": 4,
+     "note": "1999 · CHI"
+    },
+    {
+     "name": "Andre Sommersell",
+     "tier": 4,
+     "note": "2004 · OAK"
+    },
+    {
+     "name": "Andy Stokes",
+     "tier": 4,
+     "note": "2005 · NE"
+    },
+    {
+     "name": "Caleb Wilson",
+     "tier": 4,
+     "note": "2019 · ARI"
+    },
+    {
+     "name": "Chandler Harnish",
+     "tier": 4,
+     "note": "2012 · IND"
+    },
+    {
+     "name": "Jaylen Key",
+     "tier": 4,
+     "note": "2024 · NYJ"
+    },
+    {
+     "name": "Kevin McMahan",
+     "tier": 4,
+     "note": "2006 · OAK"
+    },
+    {
+     "name": "Ryan Hoag",
+     "tier": 4,
+     "note": "2003 · OAK"
+    },
+    {
+     "name": "Tevita Ofahengaue",
+     "tier": 4,
+     "note": "2001 · ARI"
+    },
+    {
+     "name": "Tim Toone",
+     "tier": 5,
+     "note": "2010 · DET"
+    }
+   ]
+  },
+  {
+   "id": "qb-first-round",
+   "category": "Draft",
+   "answerKind": "player",
+   "text": "Quarterbacks drafted in the first round (2000–2026)",
+   "answers": [
+    {
+     "name": "Aaron Rodgers",
+     "tier": 1,
+     "note": "2005 · GB"
+    },
+    {
+     "name": "Philip Rivers",
+     "tier": 1,
+     "note": "2004 · NYG"
+    },
+    {
+     "name": "Matthew Stafford",
+     "tier": 1,
+     "note": "2009 · DET"
+    },
+    {
+     "name": "Ben Roethlisberger",
+     "tier": 1,
+     "note": "2004 · PIT"
+    },
+    {
+     "name": "Matt Ryan",
+     "tier": 1,
+     "note": "2008 · ATL"
+    },
+    {
+     "name": "Patrick Mahomes",
+     "tier": 1,
+     "note": "2017 · KC"
+    },
+    {
+     "name": "Lamar Jackson",
+     "tier": 1,
+     "note": "2018 · BAL"
+    },
+    {
+     "name": "Josh Allen",
+     "tier": 1,
+     "note": "2018 · BUF"
+    },
+    {
+     "name": "Eli Manning",
+     "tier": 1,
+     "note": "2004 · SD"
+    },
+    {
+     "name": "Cam Newton",
+     "tier": 1,
+     "note": "2011 · CAR"
+    },
+    {
+     "name": "Joe Flacco",
+     "tier": 1,
+     "note": "2008 · BAL"
+    },
+    {
+     "name": "Jared Goff",
+     "tier": 1,
+     "note": "2016 · LA"
+    },
+    {
+     "name": "Michael Vick",
+     "tier": 1,
+     "note": "2001 · ATL"
+    },
+    {
+     "name": "Joe Burrow",
+     "tier": 1,
+     "note": "2020 · CIN"
+    },
+    {
+     "name": "Trevor Lawrence",
+     "tier": 1,
+     "note": "2021 · JAX"
+    },
+    {
+     "name": "Caleb Williams",
+     "tier": 1,
+     "note": "2024 · CHI"
+    },
+    {
+     "name": "Tim Tebow",
+     "tier": 1,
+     "note": "2010 · DEN"
+    },
+    {
+     "name": "Johnny Manziel",
+     "tier": 1,
+     "note": "2014 · CLE"
+    },
+    {
+     "name": "Alex Smith",
+     "tier": 2,
+     "note": "2005 · SF"
+    },
+    {
+     "name": "Carson Palmer",
+     "tier": 2,
+     "note": "2003 · CIN"
+    },
+    {
+     "name": "Baker Mayfield",
+     "tier": 2,
+     "note": "2018 · CLE"
+    },
+    {
+     "name": "Ryan Tannehill",
+     "tier": 2,
+     "note": "2012 · MIA"
+    },
+    {
+     "name": "Kyler Murray",
+     "tier": 2,
+     "note": "2019 · ARI"
+    },
+    {
+     "name": "Justin Herbert",
+     "tier": 2,
+     "note": "2020 · LAC"
+    },
+    {
+     "name": "Jameis Winston",
+     "tier": 2,
+     "note": "2015 · TB"
+    },
+    {
+     "name": "Deshaun Watson",
+     "tier": 2,
+     "note": "2017 · HOU"
+    },
+    {
+     "name": "Jay Cutler",
+     "tier": 2,
+     "note": "2006 · DEN"
+    },
+    {
+     "name": "Carson Wentz",
+     "tier": 2,
+     "note": "2016 · PHI"
+    },
+    {
+     "name": "Sam Darnold",
+     "tier": 2,
+     "note": "2018 · NYJ"
+    },
+    {
+     "name": "Andrew Luck",
+     "tier": 2,
+     "note": "2012 · IND"
+    },
+    {
+     "name": "Marcus Mariota",
+     "tier": 2,
+     "note": "2015 · TEN"
+    },
+    {
+     "name": "Daniel Jones",
+     "tier": 2,
+     "note": "2019 · NYG"
+    },
+    {
+     "name": "Tua Tagovailoa",
+     "tier": 2,
+     "note": "2020 · MIA"
+    },
+    {
+     "name": "C.J. Stroud",
+     "tier": 2,
+     "note": "2023 · HOU"
+    },
+    {
+     "name": "Robert Griffin III",
+     "tier": 2,
+     "note": "2012 · WAS"
+    },
+    {
+     "name": "Drake Maye",
+     "tier": 2,
+     "note": "2024 · NE"
+    },
+    {
+     "name": "Bo Nix",
+     "tier": 2,
+     "note": "2024 · DEN"
+    },
+    {
+     "name": "Bryce Young",
+     "tier": 2,
+     "note": "2023 · CAR"
+    },
+    {
+     "name": "Jayden Daniels",
+     "tier": 2,
+     "note": "2024 · WAS"
+    },
+    {
+     "name": "Jaxson Dart",
+     "tier": 2,
+     "note": "2025 · NYG"
+    },
+    {
+     "name": "Cam Ward",
+     "tier": 2,
+     "note": "2025 · TEN"
+    },
+    {
+     "name": "Michael Penix Jr.",
+     "tier": 2,
+     "note": "2024 · ATL"
+    },
+    {
+     "name": "J.J. McCarthy",
+     "tier": 2,
+     "note": "2024 · MIN"
+    },
+    {
+     "name": "JaMarcus Russell",
+     "tier": 2,
+     "note": "2007 · OAK"
+    },
+    {
+     "name": "Fernando Mendoza",
+     "tier": 2,
+     "note": "2026 · LV"
+    },
+    {
+     "name": "Blake Bortles",
+     "tier": 3,
+     "note": "2014 · JAX"
+    },
+    {
+     "name": "Justin Fields",
+     "tier": 3,
+     "note": "2021 · CHI"
+    },
+    {
+     "name": "Teddy Bridgewater",
+     "tier": 3,
+     "note": "2014 · MIN"
+    },
+    {
+     "name": "Mitchell Trubisky",
+     "tier": 3,
+     "note": "2017 · CHI"
+    },
+    {
+     "name": "Mac Jones",
+     "tier": 3,
+     "note": "2021 · NE"
+    },
+    {
+     "name": "Jason Campbell",
+     "tier": 3,
+     "note": "2005 · WAS"
+    },
+    {
+     "name": "Sam Bradford",
+     "tier": 3,
+     "note": "2010 · STL"
+    },
+    {
+     "name": "Jordan Love",
+     "tier": 3,
+     "note": "2020 · GB"
+    },
+    {
+     "name": "Chad Pennington",
+     "tier": 3,
+     "note": "2000 · NYJ"
+    },
+    {
+     "name": "David Carr",
+     "tier": 3,
+     "note": "2002 · HOU"
+    },
+    {
+     "name": "Mark Sanchez",
+     "tier": 3,
+     "note": "2009 · NYJ"
+    },
+    {
+     "name": "Vince Young",
+     "tier": 3,
+     "note": "2006 · TEN"
+    },
+    {
+     "name": "Josh Freeman",
+     "tier": 3,
+     "note": "2009 · TB"
+    },
+    {
+     "name": "Anthony Richardson",
+     "tier": 3,
+     "note": "2023 · IND"
+    },
+    {
+     "name": "Matt Leinart",
+     "tier": 3,
+     "note": "2006 · ARI"
+    },
+    {
+     "name": "Trey Lance",
+     "tier": 3,
+     "note": "2021 · SF"
+    },
+    {
+     "name": "Dwayne Haskins",
+     "tier": 3,
+     "note": "2019 · WAS"
+    },
+    {
+     "name": "Josh Rosen",
+     "tier": 3,
+     "note": "2018 · ARI"
+    },
+    {
+     "name": "Brady Quinn",
+     "tier": 3,
+     "note": "2007 · CLE"
+    },
+    {
+     "name": "Ty Simpson",
+     "tier": 3,
+     "note": "2026 · LA"
+    },
+    {
+     "name": "Blaine Gabbert",
+     "tier": 4,
+     "note": "2011 · JAX"
+    },
+    {
+     "name": "Byron Leftwich",
+     "tier": 4,
+     "note": "2003 · JAX"
+    },
+    {
+     "name": "Joey Harrington",
+     "tier": 4,
+     "note": "2002 · DET"
+    },
+    {
+     "name": "Zach Wilson",
+     "tier": 4,
+     "note": "2021 · NYJ"
+    },
+    {
+     "name": "Kyle Boller",
+     "tier": 4,
+     "note": "2003 · BAL"
+    },
+    {
+     "name": "Rex Grossman",
+     "tier": 4,
+     "note": "2003 · CHI"
+    },
+    {
+     "name": "Christian Ponder",
+     "tier": 4,
+     "note": "2011 · MIN"
+    },
+    {
+     "name": "Kenny Pickett",
+     "tier": 4,
+     "note": "2022 · PIT"
+    },
+    {
+     "name": "J.P. Losman",
+     "tier": 4,
+     "note": "2004 · BUF"
+    },
+    {
+     "name": "Jake Locker",
+     "tier": 4,
+     "note": "2011 · TEN"
+    },
+    {
+     "name": "Brandon Weeden",
+     "tier": 4,
+     "note": "2012 · CLE"
+    },
+    {
+     "name": "EJ Manuel",
+     "tier": 4,
+     "note": "2013 · BUF"
+    },
+    {
+     "name": "Patrick Ramsey",
+     "tier": 4,
+     "note": "2002 · WAS"
+    },
+    {
+     "name": "Paxton Lynch",
+     "tier": 5,
+     "note": "2016 · DEN"
+    }
+   ]
+  },
+  {
+   "id": "te-first-round",
+   "category": "Draft",
+   "answerKind": "player",
+   "text": "Tight ends drafted in the first round (2000–2026)",
+   "answers": [
+    {
+     "name": "Greg Olsen",
+     "tier": 1,
+     "note": "2007 · CHI"
+    },
+    {
+     "name": "Vernon Davis",
+     "tier": 1,
+     "note": "2006 · SF"
+    },
+    {
+     "name": "Jeremy Shockey",
+     "tier": 1,
+     "note": "2002 · NYG"
+    },
+    {
+     "name": "Evan Engram",
+     "tier": 1,
+     "note": "2017 · NYG"
+    },
+    {
+     "name": "Marcedes Lewis",
+     "tier": 1,
+     "note": "2006 · JAX"
+    },
+    {
+     "name": "Heath Miller",
+     "tier": 2,
+     "note": "2005 · PIT"
+    },
+    {
+     "name": "Dallas Clark",
+     "tier": 2,
+     "note": "2003 · IND"
+    },
+    {
+     "name": "T.J. Hockenson",
+     "tier": 2,
+     "note": "2019 · DET"
+    },
+    {
+     "name": "Benjamin Watson",
+     "tier": 2,
+     "note": "2004 · NE"
+    },
+    {
+     "name": "Todd Heap",
+     "tier": 2,
+     "note": "2001 · BAL"
+    },
+    {
+     "name": "David Njoku",
+     "tier": 2,
+     "note": "2017 · CLE"
+    },
+    {
+     "name": "Brock Bowers",
+     "tier": 2,
+     "note": "2024 · LV"
+    },
+    {
+     "name": "Kellen Winslow II",
+     "tier": 3,
+     "note": "2004 · CLE"
+    },
+    {
+     "name": "Eric Ebron",
+     "tier": 3,
+     "note": "2014 · DET"
+    },
+    {
+     "name": "Kyle Pitts",
+     "tier": 3,
+     "note": "2021 · ATL"
+    },
+    {
+     "name": "Jermaine Gresham",
+     "tier": 3,
+     "note": "2010 · CIN"
+    },
+    {
+     "name": "Noah Fant",
+     "tier": 3,
+     "note": "2019 · DEN"
+    },
+    {
+     "name": "Tyler Eifert",
+     "tier": 3,
+     "note": "2013 · CIN"
+    },
+    {
+     "name": "O.J. Howard",
+     "tier": 3,
+     "note": "2017 · TB"
+    },
+    {
+     "name": "Tyler Warren",
+     "tier": 3,
+     "note": "2025 · IND"
+    },
+    {
+     "name": "Colston Loveland",
+     "tier": 3,
+     "note": "2025 · CHI"
+    },
+    {
+     "name": "Bubba Franks",
+     "tier": 4,
+     "note": "2000 · GB"
+    },
+    {
+     "name": "Dalton Kincaid",
+     "tier": 4,
+     "note": "2023 · BUF"
+    },
+    {
+     "name": "Hayden Hurst",
+     "tier": 4,
+     "note": "2018 · BAL"
+    },
+    {
+     "name": "Brandon Pettigrew",
+     "tier": 4,
+     "note": "2009 · DET"
+    },
+    {
+     "name": "Dustin Keller",
+     "tier": 4,
+     "note": "2008 · NYJ"
+    },
+    {
+     "name": "Daniel Graham",
+     "tier": 4,
+     "note": "2002 · NE"
+    },
+    {
+     "name": "Jerramy Stevens",
+     "tier": 4,
+     "note": "2002 · SEA"
+    },
+    {
+     "name": "Kenyon Sadiq",
+     "tier": 4,
+     "note": "2026 · NYJ"
+    },
+    {
+     "name": "Anthony Becht",
+     "tier": 5,
+     "note": "2000 · NYJ"
+    }
+   ]
+  },
+  {
+   "id": "rb-first-round",
+   "category": "Draft",
+   "answerKind": "player",
+   "text": "Running backs drafted in the first round (2008–2026)",
+   "answers": [
+    {
+     "name": "Christian McCaffrey",
+     "tier": 1,
+     "note": "2017 · CAR"
+    },
+    {
+     "name": "Ezekiel Elliott",
+     "tier": 1,
+     "note": "2016 · DAL"
+    },
+    {
+     "name": "Saquon Barkley",
+     "tier": 1,
+     "note": "2018 · NYG"
+    },
+    {
+     "name": "Josh Jacobs",
+     "tier": 1,
+     "note": "2019 · OAK"
+    },
+    {
+     "name": "Mark Ingram",
+     "tier": 1,
+     "note": "2011 · NO"
+    },
+    {
+     "name": "Chris Johnson",
+     "tier": 2,
+     "note": "2008 · TEN"
+    },
+    {
+     "name": "Todd Gurley",
+     "tier": 2,
+     "note": "2015 · STL"
+    },
+    {
+     "name": "Melvin Gordon",
+     "tier": 2,
+     "note": "2015 · SD"
+    },
+    {
+     "name": "Bijan Robinson",
+     "tier": 2,
+     "note": "2023 · ATL"
+    },
+    {
+     "name": "Jahmyr Gibbs",
+     "tier": 2,
+     "note": "2023 · DET"
+    },
+    {
+     "name": "Jonathan Stewart",
+     "tier": 2,
+     "note": "2008 · CAR"
+    },
+    {
+     "name": "Najee Harris",
+     "tier": 2,
+     "note": "2021 · PIT"
+    },
+    {
+     "name": "Ashton Jeanty",
+     "tier": 2,
+     "note": "2025 · LV"
+    },
+    {
+     "name": "Jeremiyah Love",
+     "tier": 2,
+     "note": "2026 · ARI"
+    },
+    {
+     "name": "Doug Martin",
+     "tier": 3,
+     "note": "2012 · TB"
+    },
+    {
+     "name": "Leonard Fournette",
+     "tier": 3,
+     "note": "2017 · JAX"
+    },
+    {
+     "name": "Darren McFadden",
+     "tier": 3,
+     "note": "2008 · OAK"
+    },
+    {
+     "name": "Travis Etienne",
+     "tier": 3,
+     "note": "2021 · JAX"
+    },
+    {
+     "name": "Ryan Mathews",
+     "tier": 3,
+     "note": "2010 · SD"
+    },
+    {
+     "name": "Rashard Mendenhall",
+     "tier": 3,
+     "note": "2008 · PIT"
+    },
+    {
+     "name": "C.J. Spiller",
+     "tier": 3,
+     "note": "2010 · BUF"
+    },
+    {
+     "name": "Knowshon Moreno",
+     "tier": 3,
+     "note": "2009 · DEN"
+    },
+    {
+     "name": "Omarion Hampton",
+     "tier": 3,
+     "note": "2025 · LAC"
+    },
+    {
+     "name": "Sony Michel",
+     "tier": 4,
+     "note": "2018 · NE"
+    },
+    {
+     "name": "Clyde Edwards-Helaire",
+     "tier": 4,
+     "note": "2020 · KC"
+    },
+    {
+     "name": "Donald Brown",
+     "tier": 4,
+     "note": "2009 · IND"
+    },
+    {
+     "name": "Felix Jones",
+     "tier": 4,
+     "note": "2008 · DAL"
+    },
+    {
+     "name": "Trent Richardson",
+     "tier": 4,
+     "note": "2012 · CLE"
+    },
+    {
+     "name": "Beanie Wells",
+     "tier": 4,
+     "note": "2009 · ARI"
+    },
+    {
+     "name": "Rashaad Penny",
+     "tier": 4,
+     "note": "2018 · SEA"
+    },
+    {
+     "name": "Jahvid Best",
+     "tier": 4,
+     "note": "2010 · DET"
+    },
+    {
+     "name": "Jadarian Price",
+     "tier": 4,
+     "note": "2026 · SEA"
+    },
+    {
+     "name": "David Wilson",
+     "tier": 5,
+     "note": "2012 · NYG"
+    }
+   ]
+  },
+  {
+   "id": "wr-top-ten",
+   "category": "Draft",
+   "answerKind": "player",
+   "text": "Wide receivers drafted in the top 10 (2000–2026)",
+   "answers": [
+    {
+     "name": "Larry Fitzgerald",
+     "tier": 1,
+     "note": "2004 · ARI"
+    },
+    {
+     "name": "Mike Evans",
+     "tier": 1,
+     "note": "2014 · TB"
+    },
+    {
+     "name": "Andre Johnson",
+     "tier": 1,
+     "note": "2003 · HOU"
+    },
+    {
+     "name": "Julio Jones",
+     "tier": 1,
+     "note": "2011 · ATL"
+    },
+    {
+     "name": "Calvin Johnson",
+     "tier": 1,
+     "note": "2007 · DET"
+    },
+    {
+     "name": "Amari Cooper",
+     "tier": 1,
+     "note": "2015 · OAK"
+    },
+    {
+     "name": "Ja'Marr Chase",
+     "tier": 1,
+     "note": "2021 · CIN"
+    },
+    {
+     "name": "Travis Hunter",
+     "tier": 1,
+     "note": "2025 · JAX"
+    },
+    {
+     "name": "A.J. Green",
+     "tier": 2,
+     "note": "2011 · CIN"
+    },
+    {
+     "name": "Michael Crabtree",
+     "tier": 2,
+     "note": "2009 · SF"
+    },
+    {
+     "name": "Plaxico Burress",
+     "tier": 2,
+     "note": "2000 · PIT"
+    },
+    {
+     "name": "Mike Williams",
+     "tier": 2,
+     "note": "2017 · LAC"
+    },
+    {
+     "name": "Ted Ginn Jr.",
+     "tier": 2,
+     "note": "2007 · MIA"
+    },
+    {
+     "name": "DeVonta Smith",
+     "tier": 2,
+     "note": "2021 · PHI"
+    },
+    {
+     "name": "Jaylen Waddle",
+     "tier": 2,
+     "note": "2021 · MIA"
+    },
+    {
+     "name": "Malik Nabers",
+     "tier": 2,
+     "note": "2024 · NYG"
+    },
+    {
+     "name": "Marvin Harrison Jr.",
+     "tier": 2,
+     "note": "2024 · ARI"
+    },
+    {
+     "name": "Roy Williams",
+     "tier": 3,
+     "note": "2004 · DET"
+    },
+    {
+     "name": "Sammy Watkins",
+     "tier": 3,
+     "note": "2014 · BUF"
+    },
+    {
+     "name": "Braylon Edwards",
+     "tier": 3,
+     "note": "2005 · CLE"
+    },
+    {
+     "name": "Drake London",
+     "tier": 3,
+     "note": "2022 · ATL"
+    },
+    {
+     "name": "Garrett Wilson",
+     "tier": 3,
+     "note": "2022 · NYJ"
+    },
+    {
+     "name": "Tavon Austin",
+     "tier": 3,
+     "note": "2013 · STL"
+    },
+    {
+     "name": "Corey Davis",
+     "tier": 3,
+     "note": "2017 · TEN"
+    },
+    {
+     "name": "Koren Robinson",
+     "tier": 3,
+     "note": "2001 · SEA"
+    },
+    {
+     "name": "Travis Taylor",
+     "tier": 3,
+     "note": "2000 · BAL"
+    },
+    {
+     "name": "Tetairoa McMillan",
+     "tier": 3,
+     "note": "2025 · CAR"
+    },
+    {
+     "name": "Kevin White",
+     "tier": 3,
+     "note": "2015 · CHI"
+    },
+    {
+     "name": "Charles Rogers",
+     "tier": 3,
+     "note": "2003 · DET"
+    },
+    {
+     "name": "Carnell Tate",
+     "tier": 3,
+     "note": "2026 · TEN"
+    },
+    {
+     "name": "Darrius Heyward-Bey",
+     "tier": 4,
+     "note": "2009 · OAK"
+    },
+    {
+     "name": "Peter Warrick",
+     "tier": 4,
+     "note": "2000 · CIN"
+    },
+    {
+     "name": "Rome Odunze",
+     "tier": 4,
+     "note": "2024 · CHI"
+    },
+    {
+     "name": "Reggie Williams",
+     "tier": 4,
+     "note": "2004 · JAX"
+    },
+    {
+     "name": "John Ross",
+     "tier": 4,
+     "note": "2017 · CIN"
+    },
+    {
+     "name": "Justin Blackmon",
+     "tier": 4,
+     "note": "2012 · JAX"
+    },
+    {
+     "name": "Troy Williamson",
+     "tier": 4,
+     "note": "2005 · MIN"
+    },
+    {
+     "name": "Jordyn Tyson",
+     "tier": 4,
+     "note": "2026 · NO"
+    },
+    {
+     "name": "David Terrell",
+     "tier": 5,
+     "note": "2001 · CHI"
+    }
+   ]
+  },
+  {
+   "id": "kicker-early",
+   "category": "Draft",
+   "answerKind": "player",
+   "text": "Kickers and punters drafted in the first three rounds (1990–2026)",
+   "answers": [
+    {
+     "name": "Sebastian Janikowski",
+     "tier": 1,
+     "note": "2000 · OAK · Rd 1"
+    },
+    {
+     "name": "Jason Hanson",
+     "tier": 1,
+     "note": "1992 · DET · Rd 2"
+    },
+    {
+     "name": "Bryan Anger",
+     "tier": 1,
+     "note": "2012 · JAX · Rd 3"
+    },
+    {
+     "name": "Jason Elam",
+     "tier": 2,
+     "note": "1993 · DEN · Rd 3"
+    },
+    {
+     "name": "Todd Sauerbrun",
+     "tier": 2,
+     "note": "1995 · CHI · Rd 2"
+    },
+    {
+     "name": "Nate Kaeding",
+     "tier": 2,
+     "note": "2004 · SD · Rd 3"
+    },
+    {
+     "name": "Dustin Colquitt",
+     "tier": 2,
+     "note": "2005 · KC · Rd 3"
+    },
+    {
+     "name": "Chris Gardocki",
+     "tier": 3,
+     "note": "1991 · CHI · Rd 3"
+    },
+    {
+     "name": "Mike Nugent",
+     "tier": 3,
+     "note": "2005 · NYJ · Rd 2"
+    },
+    {
+     "name": "Doug Brien",
+     "tier": 3,
+     "note": "1994 · SF · Rd 3"
+    },
+    {
+     "name": "Brad Maynard",
+     "tier": 3,
+     "note": "1997 · NYG · Rd 3"
+    },
+    {
+     "name": "Roberto Aguayo",
+     "tier": 3,
+     "note": "2016 · TB · Rd 2"
+    },
+    {
+     "name": "Martin Gramatica",
+     "tier": 4,
+     "note": "1999 · TB · Rd 3"
+    },
+    {
+     "name": "Jake Moody",
+     "tier": 4,
+     "note": "2023 · SF · Rd 3"
+    },
+    {
+     "name": "Brett Conway",
+     "tier": 4,
+     "note": "1997 · GB · Rd 3"
+    },
+    {
+     "name": "Harold Alexander",
+     "tier": 4,
+     "note": "1993 · ATL · Rd 3"
+    },
+    {
+     "name": "B.J. Sander",
+     "tier": 4,
+     "note": "2004 · GB · Rd 3"
+    },
+    {
+     "name": "Ed Bunn",
+     "tier": 4,
+     "note": "1993 · WAS · Rd 3"
+    },
+    {
+     "name": "Steve McLaughlin",
+     "tier": 5,
+     "note": "1995 · STL · Rd 3"
+    }
+   ]
+  },
+  {
+   "id": "college-first-overall",
+   "category": "College",
+   "answerKind": "college",
+   "text": "Colleges that produced a first overall pick (1980–2026)",
+   "hint": "The school he was drafted from.",
+   "answers": [
+    {
+     "name": "Oklahoma",
+     "tier": 1,
+     "note": "Billy Sims ’80, Sam Bradford ’10, Baker Mayfield ’18, Kyler Murray ’19"
+    },
+    {
+     "name": "USC",
+     "tier": 1,
+     "note": "Keyshawn Johnson ’96, Carson Palmer ’03, Caleb Williams ’24"
+    },
+    {
+     "name": "Ohio State",
+     "tier": 1,
+     "note": "Dan Wilkinson ’94, Orlando Pace ’97"
+    },
+    {
+     "name": "Alabama",
+     "tier": 1,
+     "note": "Bryce Young ’23"
+    },
+    {
+     "name": "LSU",
+     "tier": 1,
+     "note": "JaMarcus Russell ’07, Joe Burrow ’20"
+    },
+    {
+     "name": "Miami",
+     "tier": 2,
+     "note": "Vinny Testaverde ’87, Russell Maryland ’91, Cam Ward ’25"
+    },
+    {
+     "name": "Georgia",
+     "tier": 2,
+     "note": "Matthew Stafford ’09, Travon Walker ’22"
+    },
+    {
+     "name": "Auburn",
+     "tier": 2,
+     "note": "Bo Jackson ’86, Aundray Bruce ’88, Cam Newton ’11"
+    },
+    {
+     "name": "Texas",
+     "tier": 2,
+     "note": "Kenneth Sims ’82"
+    },
+    {
+     "name": "Michigan",
+     "tier": 2,
+     "note": "Jake Long ’08"
+    },
+    {
+     "name": "Penn State",
+     "tier": 2,
+     "note": "Ki-Jana Carter ’95, Courtney Brown ’00"
+    },
+    {
+     "name": "Clemson",
+     "tier": 3,
+     "note": "Trevor Lawrence ’21"
+    },
+    {
+     "name": "Stanford",
+     "tier": 3,
+     "note": "John Elway ’83, Andrew Luck ’12"
+    },
+    {
+     "name": "Florida State",
+     "tier": 3,
+     "note": "Jameis Winston ’15"
+    },
+    {
+     "name": "Tennessee",
+     "tier": 3,
+     "note": "Peyton Manning ’98"
+    },
+    {
+     "name": "Texas A&M",
+     "tier": 3,
+     "note": "Myles Garrett ’17"
+    },
+    {
+     "name": "Indiana",
+     "tier": 3,
+     "note": "Fernando Mendoza ’26"
+    },
+    {
+     "name": "Nebraska",
+     "tier": 3,
+     "note": "Irving Fryar ’84"
+    },
+    {
+     "name": "Washington",
+     "tier": 3,
+     "note": "Steve Emtman ’92"
+    },
+    {
+     "name": "UCLA",
+     "tier": 4,
+     "note": "Troy Aikman ’89"
+    },
+    {
+     "name": "South Carolina",
+     "tier": 4,
+     "note": "George Rogers ’81, Jadeveon Clowney ’14"
+    },
+    {
+     "name": "Virginia Tech",
+     "tier": 4,
+     "note": "Bruce Smith ’85, Michael Vick ’01"
+    },
+    {
+     "name": "Cal",
+     "tier": 4,
+     "note": "Jared Goff ’16"
+    },
+    {
+     "name": "Central Michigan",
+     "tier": 4,
+     "note": "Eric Fisher ’13"
+    },
+    {
+     "name": "NC State",
+     "tier": 4,
+     "note": "Mario Williams ’06"
+    },
+    {
+     "name": "Utah",
+     "tier": 4,
+     "note": "Alex Smith ’05"
+    },
+    {
+     "name": "Ole Miss",
+     "tier": 4,
+     "note": "Eli Manning ’04"
+    },
+    {
+     "name": "Fresno State",
+     "tier": 4,
+     "note": "David Carr ’02"
+    },
+    {
+     "name": "Kentucky",
+     "tier": 4,
+     "note": "Tim Couch ’99"
+    },
+    {
+     "name": "Washington State",
+     "tier": 4,
+     "note": "Drew Bledsoe ’93"
+    },
+    {
+     "name": "Illinois",
+     "tier": 5,
+     "note": "Jeff George ’90"
+    }
+   ]
+  },
+  {
+   "id": "college-first-round-qb",
+   "category": "College",
+   "answerKind": "college",
+   "text": "Colleges that produced a first-round quarterback (2000–2026)",
+   "hint": "The school he was drafted from.",
+   "answers": [
+    {
+     "name": "USC",
+     "tier": 1,
+     "note": "Matt Leinart ’06, Mark Sanchez ’09, Sam Darnold ’18, Caleb Williams ’24"
+    },
+    {
+     "name": "Alabama",
+     "tier": 1,
+     "note": "Tua Tagovailoa ’20, Mac Jones ’21, Bryce Young ’23, Ty Simpson ’26"
+    },
+    {
+     "name": "Ohio State",
+     "tier": 1,
+     "note": "Dwayne Haskins ’19, Justin Fields ’21, C.J. Stroud ’23"
+    },
+    {
+     "name": "Oklahoma",
+     "tier": 1,
+     "note": "Sam Bradford ’10, Baker Mayfield ’18, Kyler Murray ’19"
+    },
+    {
+     "name": "LSU",
+     "tier": 1,
+     "note": "JaMarcus Russell ’07, Joe Burrow ’20, Jayden Daniels ’24"
+    },
+    {
+     "name": "Oregon",
+     "tier": 1,
+     "note": "Joey Harrington ’02, Marcus Mariota ’15, Justin Herbert ’20, Bo Nix ’24"
+    },
+    {
+     "name": "Florida State",
+     "tier": 1,
+     "note": "Christian Ponder ’11, EJ Manuel ’13, Jameis Winston ’15"
+    },
+    {
+     "name": "Florida",
+     "tier": 2,
+     "note": "Rex Grossman ’03, Tim Tebow ’10, Anthony Richardson ’23"
+    },
+    {
+     "name": "Clemson",
+     "tier": 2,
+     "note": "Deshaun Watson ’17, Trevor Lawrence ’21"
+    },
+    {
+     "name": "Georgia",
+     "tier": 2,
+     "note": "Matthew Stafford ’09"
+    },
+    {
+     "name": "Auburn",
+     "tier": 2,
+     "note": "Jason Campbell ’05, Cam Newton ’11"
+    },
+    {
+     "name": "Notre Dame",
+     "tier": 2,
+     "note": "Brady Quinn ’07"
+    },
+    {
+     "name": "Texas",
+     "tier": 2,
+     "note": "Vince Young ’06"
+    },
+    {
+     "name": "Michigan",
+     "tier": 2,
+     "note": "J.J. McCarthy ’24"
+    },
+    {
+     "name": "Miami",
+     "tier": 2,
+     "note": "Cam Ward ’25"
+    },
+    {
+     "name": "Texas A&M",
+     "tier": 2,
+     "note": "Ryan Tannehill ’12, Johnny Manziel ’14"
+    },
+    {
+     "name": "Washington",
+     "tier": 3,
+     "note": "Jake Locker ’11, Michael Penix Jr. ’24"
+    },
+    {
+     "name": "Indiana",
+     "tier": 3,
+     "note": "Fernando Mendoza ’26"
+    },
+    {
+     "name": "Stanford",
+     "tier": 3,
+     "note": "Andrew Luck ’12"
+    },
+    {
+     "name": "Cal",
+     "tier": 3,
+     "note": "Kyle Boller ’03, Aaron Rodgers ’05, Jared Goff ’16"
+    },
+    {
+     "name": "UCLA",
+     "tier": 3,
+     "note": "Josh Rosen ’18"
+    },
+    {
+     "name": "Ole Miss",
+     "tier": 3,
+     "note": "Eli Manning ’04, Jaxson Dart ’25"
+    },
+    {
+     "name": "North Carolina",
+     "tier": 3,
+     "note": "Mitchell Trubisky ’17, Drake Maye ’24"
+    },
+    {
+     "name": "North Dakota State",
+     "tier": 3,
+     "note": "Carson Wentz ’16, Trey Lance ’21"
+    },
+    {
+     "name": "Louisville",
+     "tier": 3,
+     "note": "Teddy Bridgewater ’14, Lamar Jackson ’18"
+    },
+    {
+     "name": "Marshall",
+     "tier": 3,
+     "note": "Chad Pennington ’00, Byron Leftwich ’03"
+    },
+    {
+     "name": "Pittsburgh",
+     "tier": 3,
+     "note": "Kenny Pickett ’22"
+    },
+    {
+     "name": "BYU",
+     "tier": 4,
+     "note": "Zach Wilson ’21"
+    },
+    {
+     "name": "Utah State",
+     "tier": 4,
+     "note": "Jordan Love ’20"
+    },
+    {
+     "name": "Duke",
+     "tier": 4,
+     "note": "Daniel Jones ’19"
+    },
+    {
+     "name": "Wyoming",
+     "tier": 4,
+     "note": "Josh Allen ’18"
+    },
+    {
+     "name": "Texas Tech",
+     "tier": 4,
+     "note": "Patrick Mahomes ’17"
+    },
+    {
+     "name": "Memphis",
+     "tier": 4,
+     "note": "Paxton Lynch ’16"
+    },
+    {
+     "name": "UCF",
+     "tier": 4,
+     "note": "Blake Bortles ’14"
+    },
+    {
+     "name": "Baylor",
+     "tier": 4,
+     "note": "Robert Griffin III ’12"
+    },
+    {
+     "name": "Oklahoma State",
+     "tier": 4,
+     "note": "Brandon Weeden ’12"
+    },
+    {
+     "name": "Missouri",
+     "tier": 4,
+     "note": "Blaine Gabbert ’11"
+    },
+    {
+     "name": "Kansas State",
+     "tier": 4,
+     "note": "Josh Freeman ’09"
+    },
+    {
+     "name": "Boston College",
+     "tier": 4,
+     "note": "Matt Ryan ’08"
+    },
+    {
+     "name": "Delaware",
+     "tier": 4,
+     "note": "Joe Flacco ’08"
+    },
+    {
+     "name": "Vanderbilt",
+     "tier": 4,
+     "note": "Jay Cutler ’06"
+    },
+    {
+     "name": "Utah",
+     "tier": 4,
+     "note": "Alex Smith ’05"
+    },
+    {
+     "name": "Miami (OH)",
+     "tier": 4,
+     "note": "Ben Roethlisberger ’04"
+    },
+    {
+     "name": "NC State",
+     "tier": 4,
+     "note": "Philip Rivers ’04"
+    },
+    {
+     "name": "Fresno State",
+     "tier": 4,
+     "note": "David Carr ’02"
+    },
+    {
+     "name": "Virginia Tech",
+     "tier": 4,
+     "note": "Michael Vick ’01"
+    },
+    {
+     "name": "Tulane",
+     "tier": 5,
+     "note": "Patrick Ramsey ’02, J.P. Losman ’04"
+    }
+   ]
+  },
+  {
+   "id": "qb-cle",
+   "category": "Starting QBs",
+   "answerKind": "player",
+   "text": "Quarterbacks who started a game for the Cleveland Browns (1999–2025)",
+   "hint": "Playoff starts count too.",
+   "answers": [
+    {
+     "name": "Baker Mayfield",
+     "tier": 1,
+     "note": "61 starts"
+    },
+    {
+     "name": "Deshaun Watson",
+     "tier": 1,
+     "note": "19 starts"
+    },
+    {
+     "name": "Joe Flacco",
+     "tier": 1,
+     "note": "10 starts"
+    },
+    {
+     "name": "Tim Couch",
+     "tier": 1,
+     "note": "58 starts"
+    },
+    {
+     "name": "Jameis Winston",
+     "tier": 1,
+     "note": "9 starts"
+    },
+    {
+     "name": "Derek Anderson",
+     "tier": 1,
+     "note": "34 starts"
+    },
+    {
+     "name": "Johnny Manziel",
+     "tier": 1,
+     "note": "8 starts"
+    },
+    {
+     "name": "Shedeur Sanders",
+     "tier": 1,
+     "note": "7 starts"
+    },
+    {
+     "name": "Jacoby Brissett",
+     "tier": 2,
+     "note": "11 starts"
+    },
+    {
+     "name": "Jeff Garcia",
+     "tier": 2,
+     "note": "10 starts"
+    },
+    {
+     "name": "Josh McCown",
+     "tier": 2,
+     "note": "11 starts"
+    },
+    {
+     "name": "Colt McCoy",
+     "tier": 2,
+     "note": "21 starts"
+    },
+    {
+     "name": "Brandon Weeden",
+     "tier": 2,
+     "note": "20 starts"
+    },
+    {
+     "name": "Brian Hoyer",
+     "tier": 2,
+     "note": "16 starts"
+    },
+    {
+     "name": "Jason Campbell",
+     "tier": 2,
+     "note": "8 starts"
+    },
+    {
+     "name": "Charlie Frye",
+     "tier": 2,
+     "note": "19 starts"
+    },
+    {
+     "name": "Trent Dilfer",
+     "tier": 2,
+     "note": "11 starts"
+    },
+    {
+     "name": "Brady Quinn",
+     "tier": 2,
+     "note": "12 starts"
+    },
+    {
+     "name": "Robert Griffin III",
+     "tier": 2,
+     "note": "5 starts"
+    },
+    {
+     "name": "DeShone Kizer",
+     "tier": 3,
+     "note": "15 starts"
+    },
+    {
+     "name": "Kelly Holcomb",
+     "tier": 3,
+     "note": "14 starts"
+    },
+    {
+     "name": "Tyrod Taylor",
+     "tier": 3,
+     "note": "3 starts"
+    },
+    {
+     "name": "Jake Delhomme",
+     "tier": 3,
+     "note": "4 starts"
+    },
+    {
+     "name": "Seneca Wallace",
+     "tier": 3,
+     "note": "7 starts"
+    },
+    {
+     "name": "Cody Kessler",
+     "tier": 3,
+     "note": "8 starts"
+    },
+    {
+     "name": "Dillon Gabriel",
+     "tier": 3,
+     "note": "6 starts"
+    },
+    {
+     "name": "Doug Pederson",
+     "tier": 4,
+     "note": "8 starts"
+    },
+    {
+     "name": "Case Keenum",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Luke McCown",
+     "tier": 4,
+     "note": "4 starts"
+    },
+    {
+     "name": "Dorian Thompson-Robinson",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Ken Dorsey",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Ty Detmer",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Austin Davis",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "P.J. Walker",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Nick Mullens",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Bruce Gradkowski",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Jeff Driskel",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Bailey Zappe",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Kevin Hogan",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Spergon Wynn",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Connor Shaw",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Thaddeus Lewis",
+     "tier": 5,
+     "note": "1 start"
+    }
+   ]
+  },
+  {
+   "id": "qb-chi",
+   "category": "Starting QBs",
+   "answerKind": "player",
+   "text": "Quarterbacks who started a game for the Chicago Bears (1999–2025)",
+   "hint": "Playoff starts count too.",
+   "answers": [
+    {
+     "name": "Jay Cutler",
+     "tier": 1,
+     "note": "104 starts"
+    },
+    {
+     "name": "Mitchell Trubisky",
+     "tier": 1,
+     "note": "52 starts"
+    },
+    {
+     "name": "Justin Fields",
+     "tier": 1,
+     "note": "38 starts"
+    },
+    {
+     "name": "Caleb Williams",
+     "tier": 1,
+     "note": "36 starts"
+    },
+    {
+     "name": "Rex Grossman",
+     "tier": 1,
+     "note": "34 starts"
+    },
+    {
+     "name": "Kyle Orton",
+     "tier": 2,
+     "note": "33 starts"
+    },
+    {
+     "name": "Andy Dalton",
+     "tier": 2,
+     "note": "6 starts"
+    },
+    {
+     "name": "Jim Miller",
+     "tier": 2,
+     "note": "27 starts"
+    },
+    {
+     "name": "Chris Chandler",
+     "tier": 2,
+     "note": "13 starts"
+    },
+    {
+     "name": "Josh McCown",
+     "tier": 2,
+     "note": "7 starts"
+    },
+    {
+     "name": "Nick Foles",
+     "tier": 2,
+     "note": "8 starts"
+    },
+    {
+     "name": "Cade McNown",
+     "tier": 3,
+     "note": "15 starts"
+    },
+    {
+     "name": "Shane Matthews",
+     "tier": 3,
+     "note": "15 starts"
+    },
+    {
+     "name": "Kordell Stewart",
+     "tier": 3,
+     "note": "8 starts"
+    },
+    {
+     "name": "Brian Griese",
+     "tier": 3,
+     "note": "6 starts"
+    },
+    {
+     "name": "Brian Hoyer",
+     "tier": 3,
+     "note": "5 starts"
+    },
+    {
+     "name": "Matt Barkley",
+     "tier": 3,
+     "note": "6 starts"
+    },
+    {
+     "name": "Mike Glennon",
+     "tier": 3,
+     "note": "4 starts"
+    },
+    {
+     "name": "Chad Hutchinson",
+     "tier": 4,
+     "note": "5 starts"
+    },
+    {
+     "name": "Craig Krenzel",
+     "tier": 4,
+     "note": "5 starts"
+    },
+    {
+     "name": "Jason Campbell",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Tyson Bagent",
+     "tier": 4,
+     "note": "4 starts"
+    },
+    {
+     "name": "Caleb Hanie",
+     "tier": 4,
+     "note": "4 starts"
+    },
+    {
+     "name": "Chase Daniel",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Jonathan Quinn",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Jimmy Clausen",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Trevor Siemian",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Todd Collins",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Nathan Peterman",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Henry Burris",
+     "tier": 5,
+     "note": "1 start"
+    }
+   ]
+  },
+  {
+   "id": "qb-nyj",
+   "category": "Starting QBs",
+   "answerKind": "player",
+   "text": "Quarterbacks who started a game for the New York Jets (1999–2025)",
+   "hint": "Playoff starts count too.",
+   "answers": [
+    {
+     "name": "Ryan Fitzpatrick",
+     "tier": 1,
+     "note": "27 starts"
+    },
+    {
+     "name": "Sam Darnold",
+     "tier": 1,
+     "note": "38 starts"
+    },
+    {
+     "name": "Aaron Rodgers",
+     "tier": 1,
+     "note": "18 starts"
+    },
+    {
+     "name": "Geno Smith",
+     "tier": 1,
+     "note": "30 starts"
+    },
+    {
+     "name": "Brett Favre",
+     "tier": 1,
+     "note": "16 starts"
+    },
+    {
+     "name": "Mark Sanchez",
+     "tier": 1,
+     "note": "67 starts"
+    },
+    {
+     "name": "Chad Pennington",
+     "tier": 2,
+     "note": "67 starts"
+    },
+    {
+     "name": "Vinny Testaverde",
+     "tier": 2,
+     "note": "48 starts"
+    },
+    {
+     "name": "Joe Flacco",
+     "tier": 2,
+     "note": "9 starts"
+    },
+    {
+     "name": "Zach Wilson",
+     "tier": 2,
+     "note": "33 starts"
+    },
+    {
+     "name": "Justin Fields",
+     "tier": 2,
+     "note": "7 starts"
+    },
+    {
+     "name": "Josh McCown",
+     "tier": 3,
+     "note": "16 starts"
+    },
+    {
+     "name": "Michael Vick",
+     "tier": 3,
+     "note": "3 starts"
+    },
+    {
+     "name": "Tyrod Taylor",
+     "tier": 3,
+     "note": "8 starts"
+    },
+    {
+     "name": "Ray Lucas",
+     "tier": 3,
+     "note": "10 starts"
+    },
+    {
+     "name": "Kellen Clemens",
+     "tier": 3,
+     "note": "8 starts"
+    },
+    {
+     "name": "Brooks Bollinger",
+     "tier": 4,
+     "note": "9 starts"
+    },
+    {
+     "name": "Rick Mirer",
+     "tier": 4,
+     "note": "6 starts"
+    },
+    {
+     "name": "Mike White",
+     "tier": 4,
+     "note": "7 starts"
+    },
+    {
+     "name": "Bryce Petty",
+     "tier": 4,
+     "note": "7 starts"
+    },
+    {
+     "name": "Mark Brunell",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Trevor Siemian",
+     "tier": 4,
+     "note": "4 starts"
+    },
+    {
+     "name": "Quincy Carter",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Tim Boyle",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Brady Cook",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Luke Falk",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Greg McElroy",
+     "tier": 5,
+     "note": "1 start"
+    }
+   ]
+  },
+  {
+   "id": "qb-dal",
+   "category": "Starting QBs",
+   "answerKind": "player",
+   "text": "Quarterbacks who started a game for the Dallas Cowboys (1999–2025)",
+   "hint": "Playoff starts count too.",
+   "answers": [
+    {
+     "name": "Dak Prescott",
+     "tier": 1,
+     "note": "145 starts"
+    },
+    {
+     "name": "Tony Romo",
+     "tier": 1,
+     "note": "133 starts"
+    },
+    {
+     "name": "Troy Aikman",
+     "tier": 1,
+     "note": "26 starts"
+    },
+    {
+     "name": "Andy Dalton",
+     "tier": 2,
+     "note": "9 starts"
+    },
+    {
+     "name": "Drew Bledsoe",
+     "tier": 2,
+     "note": "22 starts"
+    },
+    {
+     "name": "Quincy Carter",
+     "tier": 2,
+     "note": "32 starts"
+    },
+    {
+     "name": "Jon Kitna",
+     "tier": 2,
+     "note": "9 starts"
+    },
+    {
+     "name": "Vinny Testaverde",
+     "tier": 3,
+     "note": "15 starts"
+    },
+    {
+     "name": "Cooper Rush",
+     "tier": 3,
+     "note": "14 starts"
+    },
+    {
+     "name": "Randall Cunningham",
+     "tier": 3,
+     "note": "3 starts"
+    },
+    {
+     "name": "Chad Hutchinson",
+     "tier": 3,
+     "note": "9 starts"
+    },
+    {
+     "name": "Brad Johnson",
+     "tier": 3,
+     "note": "3 starts"
+    },
+    {
+     "name": "Brandon Weeden",
+     "tier": 3,
+     "note": "4 starts"
+    },
+    {
+     "name": "Anthony Wright",
+     "tier": 3,
+     "note": "5 starts"
+    },
+    {
+     "name": "Mark Sanchez",
+     "tier": 3,
+     "note": "1 start"
+    },
+    {
+     "name": "Matt Cassel",
+     "tier": 4,
+     "note": "7 starts"
+    },
+    {
+     "name": "Ryan Leaf",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Kyle Orton",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Kellen Moore",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Clint Stoerner",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Jason Garrett",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Trey Lance",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Stephen McGee",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Garrett Gilbert",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Ben DiNucci",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Drew Henson",
+     "tier": 5,
+     "note": "1 start"
+    }
+   ]
+  },
+  {
+   "id": "qb-den",
+   "category": "Starting QBs",
+   "answerKind": "player",
+   "text": "Quarterbacks who started a game for the Denver Broncos (1999–2025)",
+   "hint": "Playoff starts count too.",
+   "answers": [
+    {
+     "name": "Peyton Manning",
+     "tier": 1,
+     "note": "65 starts"
+    },
+    {
+     "name": "Russell Wilson",
+     "tier": 1,
+     "note": "30 starts"
+    },
+    {
+     "name": "Jay Cutler",
+     "tier": 1,
+     "note": "37 starts"
+    },
+    {
+     "name": "Jake Plummer",
+     "tier": 1,
+     "note": "58 starts"
+    },
+    {
+     "name": "Bo Nix",
+     "tier": 1,
+     "note": "36 starts"
+    },
+    {
+     "name": "Tim Tebow",
+     "tier": 1,
+     "note": "16 starts"
+    },
+    {
+     "name": "Brian Griese",
+     "tier": 2,
+     "note": "50 starts"
+    },
+    {
+     "name": "Joe Flacco",
+     "tier": 2,
+     "note": "8 starts"
+    },
+    {
+     "name": "Kyle Orton",
+     "tier": 2,
+     "note": "33 starts"
+    },
+    {
+     "name": "Teddy Bridgewater",
+     "tier": 2,
+     "note": "14 starts"
+    },
+    {
+     "name": "Case Keenum",
+     "tier": 3,
+     "note": "16 starts"
+    },
+    {
+     "name": "Trevor Siemian",
+     "tier": 3,
+     "note": "24 starts"
+    },
+    {
+     "name": "Drew Lock",
+     "tier": 3,
+     "note": "21 starts"
+    },
+    {
+     "name": "Gus Frerotte",
+     "tier": 3,
+     "note": "9 starts"
+    },
+    {
+     "name": "Brock Osweiler",
+     "tier": 3,
+     "note": "11 starts"
+    },
+    {
+     "name": "Steve Beuerlein",
+     "tier": 4,
+     "note": "5 starts"
+    },
+    {
+     "name": "Chris Miller",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Paxton Lynch",
+     "tier": 4,
+     "note": "4 starts"
+    },
+    {
+     "name": "Danny Kanell",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Brandon Allen",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Jarrett Stidham",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Jeff Driskel",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Chris Simms",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Kendall Hinton",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Brett Rypien",
+     "tier": 5,
+     "note": "3 starts"
+    }
+   ]
+  },
+  {
+   "id": "qb-mia",
+   "category": "Starting QBs",
+   "answerKind": "player",
+   "text": "Quarterbacks who started a game for the Miami Dolphins (1999–2025)",
+   "hint": "Playoff starts count too.",
+   "answers": [
+    {
+     "name": "Ryan Tannehill",
+     "tier": 1,
+     "note": "88 starts"
+    },
+    {
+     "name": "Tua Tagovailoa",
+     "tier": 1,
+     "note": "77 starts"
+    },
+    {
+     "name": "Ryan Fitzpatrick",
+     "tier": 1,
+     "note": "20 starts"
+    },
+    {
+     "name": "Dan Marino",
+     "tier": 1,
+     "note": "13 starts"
+    },
+    {
+     "name": "Jay Cutler",
+     "tier": 2,
+     "note": "14 starts"
+    },
+    {
+     "name": "Jay Fiedler",
+     "tier": 2,
+     "note": "61 starts"
+    },
+    {
+     "name": "Chad Henne",
+     "tier": 2,
+     "note": "31 starts"
+    },
+    {
+     "name": "Chad Pennington",
+     "tier": 2,
+     "note": "21 starts"
+    },
+    {
+     "name": "Gus Frerotte",
+     "tier": 2,
+     "note": "15 starts"
+    },
+    {
+     "name": "Matt Moore",
+     "tier": 2,
+     "note": "18 starts"
+    },
+    {
+     "name": "Daunte Culpepper",
+     "tier": 3,
+     "note": "4 starts"
+    },
+    {
+     "name": "Joey Harrington",
+     "tier": 3,
+     "note": "11 starts"
+    },
+    {
+     "name": "Jacoby Brissett",
+     "tier": 3,
+     "note": "5 starts"
+    },
+    {
+     "name": "Trent Green",
+     "tier": 3,
+     "note": "5 starts"
+    },
+    {
+     "name": "Teddy Bridgewater",
+     "tier": 3,
+     "note": "3 starts"
+    },
+    {
+     "name": "Brian Griese",
+     "tier": 3,
+     "note": "5 starts"
+    },
+    {
+     "name": "A.J. Feeley",
+     "tier": 3,
+     "note": "8 starts"
+    },
+    {
+     "name": "Quinn Ewers",
+     "tier": 3,
+     "note": "3 starts"
+    },
+    {
+     "name": "Damon Huard",
+     "tier": 4,
+     "note": "7 starts"
+    },
+    {
+     "name": "Cleo Lemon",
+     "tier": 4,
+     "note": "8 starts"
+    },
+    {
+     "name": "Brock Osweiler",
+     "tier": 4,
+     "note": "5 starts"
+    },
+    {
+     "name": "Ray Lucas",
+     "tier": 4,
+     "note": "6 starts"
+    },
+    {
+     "name": "Tyler Huntley",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "John Beck",
+     "tier": 4,
+     "note": "4 starts"
+    },
+    {
+     "name": "Josh Rosen",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Skylar Thompson",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Sage Rosenfels",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Tim Boyle",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Tyler Thigpen",
+     "tier": 5,
+     "note": "1 start"
+    }
+   ]
+  },
+  {
+   "id": "qb-was",
+   "category": "Starting QBs",
+   "answerKind": "player",
+   "text": "Quarterbacks who started a game for Washington (1999–2025)",
+   "hint": "Playoff starts count too.",
+   "answers": [
+    {
+     "name": "Kirk Cousins",
+     "tier": 1,
+     "note": "58 starts"
+    },
+    {
+     "name": "Alex Smith",
+     "tier": 1,
+     "note": "16 starts"
+    },
+    {
+     "name": "Donovan McNabb",
+     "tier": 1,
+     "note": "13 starts"
+    },
+    {
+     "name": "Mark Brunell",
+     "tier": 1,
+     "note": "35 starts"
+    },
+    {
+     "name": "Robert Griffin III",
+     "tier": 1,
+     "note": "36 starts"
+    },
+    {
+     "name": "Jayden Daniels",
+     "tier": 1,
+     "note": "23 starts"
+    },
+    {
+     "name": "Jason Campbell",
+     "tier": 2,
+     "note": "52 starts"
+    },
+    {
+     "name": "Brad Johnson",
+     "tier": 2,
+     "note": "29 starts"
+    },
+    {
+     "name": "Marcus Mariota",
+     "tier": 2,
+     "note": "12 starts"
+    },
+    {
+     "name": "Carson Wentz",
+     "tier": 2,
+     "note": "7 starts"
+    },
+    {
+     "name": "Taylor Heinicke",
+     "tier": 3,
+     "note": "25 starts"
+    },
+    {
+     "name": "Patrick Ramsey",
+     "tier": 3,
+     "note": "24 starts"
+    },
+    {
+     "name": "Rex Grossman",
+     "tier": 3,
+     "note": "16 starts"
+    },
+    {
+     "name": "Sam Howell",
+     "tier": 3,
+     "note": "18 starts"
+    },
+    {
+     "name": "Tony Banks",
+     "tier": 3,
+     "note": "14 starts"
+    },
+    {
+     "name": "Case Keenum",
+     "tier": 3,
+     "note": "8 starts"
+    },
+    {
+     "name": "Ryan Fitzpatrick",
+     "tier": 3,
+     "note": "1 start"
+    },
+    {
+     "name": "Dwayne Haskins",
+     "tier": 3,
+     "note": "13 starts"
+    },
+    {
+     "name": "Jeff George",
+     "tier": 4,
+     "note": "7 starts"
+    },
+    {
+     "name": "Colt McCoy",
+     "tier": 4,
+     "note": "7 starts"
+    },
+    {
+     "name": "Shane Matthews",
+     "tier": 4,
+     "note": "7 starts"
+    },
+    {
+     "name": "Josh Johnson",
+     "tier": 4,
+     "note": "5 starts"
+    },
+    {
+     "name": "Kyle Allen",
+     "tier": 4,
+     "note": "4 starts"
+    },
+    {
+     "name": "Tim Hasselbeck",
+     "tier": 4,
+     "note": "5 starts"
+    },
+    {
+     "name": "Todd Collins",
+     "tier": 4,
+     "note": "4 starts"
+    },
+    {
+     "name": "Danny Wuerffel",
+     "tier": 4,
+     "note": "4 starts"
+    },
+    {
+     "name": "Mark Sanchez",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "John Beck",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Garrett Gilbert",
+     "tier": 5,
+     "note": "1 start"
+    }
+   ]
+  },
+  {
+   "id": "qb-journeymen",
+   "category": "Starting QBs",
+   "answerKind": "player",
+   "text": "Quarterbacks who started games for 4+ different franchises (1999–2025)",
+   "hint": "Moves count as the same franchise.",
+   "answers": [
+    {
+     "name": "Russell Wilson",
+     "tier": 1,
+     "note": "DEN, NYG, PIT, SEA"
+    },
+    {
+     "name": "Joe Flacco",
+     "tier": 1,
+     "note": "BAL, CIN, CLE, DEN, IND, NYJ"
+    },
+    {
+     "name": "Andy Dalton",
+     "tier": 1,
+     "note": "CAR, CHI, CIN, DAL, NO"
+    },
+    {
+     "name": "Ryan Fitzpatrick",
+     "tier": 1,
+     "note": "BUF, CIN, HOU, LA, MIA, NYJ, TB, TEN, WAS"
+    },
+    {
+     "name": "Baker Mayfield",
+     "tier": 1,
+     "note": "CAR, CLE, LA, TB"
+    },
+    {
+     "name": "Michael Vick",
+     "tier": 1,
+     "note": "ATL, NYJ, PHI, PIT"
+    },
+    {
+     "name": "Carson Wentz",
+     "tier": 1,
+     "note": "IND, KC, LA, MIN, PHI, WAS"
+    },
+    {
+     "name": "Jameis Winston",
+     "tier": 2,
+     "note": "CLE, NO, NYG, TB"
+    },
+    {
+     "name": "Sam Darnold",
+     "tier": 2,
+     "note": "CAR, MIN, NYJ, SEA, SF"
+    },
+    {
+     "name": "Geno Smith",
+     "tier": 2,
+     "note": "LV, NYG, NYJ, SEA"
+    },
+    {
+     "name": "Tyrod Taylor",
+     "tier": 2,
+     "note": "BAL, BUF, CLE, HOU, LAC, NYG, NYJ"
+    },
+    {
+     "name": "Kerry Collins",
+     "tier": 2,
+     "note": "IND, LV, NYG, TEN"
+    },
+    {
+     "name": "Daunte Culpepper",
+     "tier": 2,
+     "note": "DET, LV, MIA, MIN"
+    },
+    {
+     "name": "Teddy Bridgewater",
+     "tier": 2,
+     "note": "CAR, DEN, MIA, MIN, NO"
+    },
+    {
+     "name": "Jon Kitna",
+     "tier": 2,
+     "note": "CIN, DAL, DET, SEA"
+    },
+    {
+     "name": "Mark Brunell",
+     "tier": 2,
+     "note": "JAX, NO, NYJ, WAS"
+    },
+    {
+     "name": "Josh McCown",
+     "tier": 3,
+     "note": "ARI, CHI, CLE, LV, NYJ, TB"
+    },
+    {
+     "name": "Jeff Garcia",
+     "tier": 3,
+     "note": "CLE, DET, PHI, SF, TB"
+    },
+    {
+     "name": "Jacoby Brissett",
+     "tier": 3,
+     "note": "ARI, CLE, IND, MIA, NE"
+    },
+    {
+     "name": "Nick Foles",
+     "tier": 3,
+     "note": "CHI, IND, JAX, KC, LA, PHI"
+    },
+    {
+     "name": "Matt Cassel",
+     "tier": 3,
+     "note": "DAL, KC, MIN, NE, TEN"
+    },
+    {
+     "name": "Case Keenum",
+     "tier": 3,
+     "note": "CLE, DEN, HOU, LA, MIN, WAS"
+    },
+    {
+     "name": "Gardner Minshew",
+     "tier": 3,
+     "note": "IND, JAX, KC, LV, PHI"
+    },
+    {
+     "name": "Brian Hoyer",
+     "tier": 3,
+     "note": "ARI, CHI, CLE, HOU, IND, LV, NE, SF"
+    },
+    {
+     "name": "Jimmy Garoppolo",
+     "tier": 3,
+     "note": "LA, LV, NE, SF"
+    },
+    {
+     "name": "Jake Delhomme",
+     "tier": 3,
+     "note": "CAR, CLE, HOU, NO"
+    },
+    {
+     "name": "Jason Campbell",
+     "tier": 3,
+     "note": "CHI, CLE, LV, WAS"
+    },
+    {
+     "name": "Sam Bradford",
+     "tier": 4,
+     "note": "ARI, LA, MIN, PHI"
+    },
+    {
+     "name": "Brad Johnson",
+     "tier": 4,
+     "note": "DAL, MIN, TB, WAS"
+    },
+    {
+     "name": "Kyle Orton",
+     "tier": 4,
+     "note": "BUF, CHI, DAL, DEN, KC"
+    },
+    {
+     "name": "Blaine Gabbert",
+     "tier": 4,
+     "note": "ARI, JAX, KC, SF, TB, TEN"
+    },
+    {
+     "name": "Mark Sanchez",
+     "tier": 4,
+     "note": "DAL, NYJ, PHI, WAS"
+    },
+    {
+     "name": "Gus Frerotte",
+     "tier": 4,
+     "note": "CIN, DEN, DET, LA, MIA, MIN"
+    },
+    {
+     "name": "Brian Griese",
+     "tier": 4,
+     "note": "CHI, DEN, MIA, TB"
+    },
+    {
+     "name": "Trent Dilfer",
+     "tier": 4,
+     "note": "BAL, CLE, SEA, SF, TB"
+    },
+    {
+     "name": "Jeff Blake",
+     "tier": 4,
+     "note": "ARI, BAL, CIN, NO"
+    },
+    {
+     "name": "Byron Leftwich",
+     "tier": 4,
+     "note": "ATL, JAX, PIT, TB"
+    },
+    {
+     "name": "Derek Anderson",
+     "tier": 4,
+     "note": "ARI, BUF, CAR, CLE"
+    },
+    {
+     "name": "Colt McCoy",
+     "tier": 4,
+     "note": "ARI, CLE, NYG, WAS"
+    },
+    {
+     "name": "Trevor Siemian",
+     "tier": 4,
+     "note": "CHI, DEN, NO, NYJ"
+    },
+    {
+     "name": "Shaun Hill",
+     "tier": 4,
+     "note": "DET, LA, MIN, SF"
+    },
+    {
+     "name": "Mike Glennon",
+     "tier": 4,
+     "note": "CHI, JAX, NYG, TB"
+    },
+    {
+     "name": "Joshua Dobbs",
+     "tier": 4,
+     "note": "ARI, MIN, SF, TEN"
+    },
+    {
+     "name": "Jeff Driskel",
+     "tier": 4,
+     "note": "CIN, CLE, DEN, DET"
+    },
+    {
+     "name": "Luke McCown",
+     "tier": 5,
+     "note": "CLE, JAX, NO, TB"
+    }
+   ]
+  },
+  {
+   "id": "qb-playoff",
+   "category": "Starting QBs",
+   "answerKind": "player",
+   "text": "Quarterbacks who started a playoff game (2010–2025 seasons)",
+   "answers": [
+    {
+     "name": "Tom Brady",
+     "tier": 1,
+     "note": "30 starts"
+    },
+    {
+     "name": "Aaron Rodgers",
+     "tier": 1,
+     "note": "21 starts"
+    },
+    {
+     "name": "Drew Brees",
+     "tier": 1,
+     "note": "12 starts"
+    },
+    {
+     "name": "Russell Wilson",
+     "tier": 1,
+     "note": "17 starts"
+    },
+    {
+     "name": "Patrick Mahomes",
+     "tier": 1,
+     "note": "21 starts"
+    },
+    {
+     "name": "Peyton Manning",
+     "tier": 1,
+     "note": "9 starts"
+    },
+    {
+     "name": "Matthew Stafford",
+     "tier": 1,
+     "note": "13 starts"
+    },
+    {
+     "name": "Ben Roethlisberger",
+     "tier": 1,
+     "note": "13 starts"
+    },
+    {
+     "name": "Josh Allen",
+     "tier": 1,
+     "note": "15 starts"
+    },
+    {
+     "name": "Philip Rivers",
+     "tier": 1,
+     "note": "5 starts"
+    },
+    {
+     "name": "Matt Ryan",
+     "tier": 1,
+     "note": "9 starts"
+    },
+    {
+     "name": "Joe Flacco",
+     "tier": 1,
+     "note": "11 starts"
+    },
+    {
+     "name": "Lamar Jackson",
+     "tier": 1,
+     "note": "8 starts"
+    },
+    {
+     "name": "Cam Newton",
+     "tier": 1,
+     "note": "7 starts"
+    },
+    {
+     "name": "Eli Manning",
+     "tier": 1,
+     "note": "5 starts"
+    },
+    {
+     "name": "Jalen Hurts",
+     "tier": 1,
+     "note": "10 starts"
+    },
+    {
+     "name": "Joe Burrow",
+     "tier": 1,
+     "note": "7 starts"
+    },
+    {
+     "name": "Michael Vick",
+     "tier": 1,
+     "note": "1 start"
+    },
+    {
+     "name": "Brock Purdy",
+     "tier": 1,
+     "note": "8 starts"
+    },
+    {
+     "name": "Trevor Lawrence",
+     "tier": 1,
+     "note": "3 starts"
+    },
+    {
+     "name": "Caleb Williams",
+     "tier": 1,
+     "note": "2 starts"
+    },
+    {
+     "name": "Tim Tebow",
+     "tier": 1,
+     "note": "2 starts"
+    },
+    {
+     "name": "Jared Goff",
+     "tier": 2,
+     "note": "9 starts"
+    },
+    {
+     "name": "Dak Prescott",
+     "tier": 2,
+     "note": "7 starts"
+    },
+    {
+     "name": "Kirk Cousins",
+     "tier": 2,
+     "note": "4 starts"
+    },
+    {
+     "name": "Alex Smith",
+     "tier": 2,
+     "note": "7 starts"
+    },
+    {
+     "name": "Andy Dalton",
+     "tier": 2,
+     "note": "4 starts"
+    },
+    {
+     "name": "Baker Mayfield",
+     "tier": 2,
+     "note": "5 starts"
+    },
+    {
+     "name": "Ryan Tannehill",
+     "tier": 2,
+     "note": "5 starts"
+    },
+    {
+     "name": "Derek Carr",
+     "tier": 2,
+     "note": "1 start"
+    },
+    {
+     "name": "Andrew Luck",
+     "tier": 2,
+     "note": "8 starts"
+    },
+    {
+     "name": "Carson Palmer",
+     "tier": 2,
+     "note": "2 starts"
+    },
+    {
+     "name": "Justin Herbert",
+     "tier": 2,
+     "note": "3 starts"
+    },
+    {
+     "name": "C.J. Stroud",
+     "tier": 2,
+     "note": "6 starts"
+    },
+    {
+     "name": "Tony Romo",
+     "tier": 2,
+     "note": "2 starts"
+    },
+    {
+     "name": "Colin Kaepernick",
+     "tier": 2,
+     "note": "6 starts"
+    },
+    {
+     "name": "Drake Maye",
+     "tier": 2,
+     "note": "4 starts"
+    },
+    {
+     "name": "Tua Tagovailoa",
+     "tier": 2,
+     "note": "1 start"
+    },
+    {
+     "name": "Jayden Daniels",
+     "tier": 2,
+     "note": "3 starts"
+    },
+    {
+     "name": "Bo Nix",
+     "tier": 2,
+     "note": "2 starts"
+    },
+    {
+     "name": "Robert Griffin III",
+     "tier": 2,
+     "note": "1 start"
+    },
+    {
+     "name": "Bryce Young",
+     "tier": 2,
+     "note": "1 start"
+    },
+    {
+     "name": "Deshaun Watson",
+     "tier": 3,
+     "note": "3 starts"
+    },
+    {
+     "name": "Sam Darnold",
+     "tier": 3,
+     "note": "4 starts"
+    },
+    {
+     "name": "Kyler Murray",
+     "tier": 3,
+     "note": "1 start"
+    },
+    {
+     "name": "Matt Hasselbeck",
+     "tier": 3,
+     "note": "2 starts"
+    },
+    {
+     "name": "Jay Cutler",
+     "tier": 3,
+     "note": "2 starts"
+    },
+    {
+     "name": "Carson Wentz",
+     "tier": 3,
+     "note": "1 start"
+    },
+    {
+     "name": "Marcus Mariota",
+     "tier": 3,
+     "note": "2 starts"
+    },
+    {
+     "name": "Jimmy Garoppolo",
+     "tier": 3,
+     "note": "6 starts"
+    },
+    {
+     "name": "Geno Smith",
+     "tier": 3,
+     "note": "1 start"
+    },
+    {
+     "name": "Daniel Jones",
+     "tier": 3,
+     "note": "2 starts"
+    },
+    {
+     "name": "Nick Foles",
+     "tier": 3,
+     "note": "6 starts"
+    },
+    {
+     "name": "Matt Schaub",
+     "tier": 3,
+     "note": "2 starts"
+    },
+    {
+     "name": "Jordan Love",
+     "tier": 3,
+     "note": "4 starts"
+    },
+    {
+     "name": "Blake Bortles",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Mitchell Trubisky",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Tyrod Taylor",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Teddy Bridgewater",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Mark Sanchez",
+     "tier": 4,
+     "note": "3 starts"
+    },
+    {
+     "name": "Mac Jones",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Case Keenum",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Matt Cassel",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Brian Hoyer",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Brock Osweiler",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Taylor Heinicke",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Matt Moore",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Tyler Huntley",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Mason Rudolph",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "T.J. Yates",
+     "tier": 4,
+     "note": "2 starts"
+    },
+    {
+     "name": "Joe Webb",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Jarrett Stidham",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "A.J. McCarron",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Ryan Lindley",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Skylar Thompson",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "John Wolford",
+     "tier": 4,
+     "note": "1 start"
+    },
+    {
+     "name": "Connor Cook",
+     "tier": 5,
+     "note": "1 start"
+    }
+   ]
+  },
+  {
+   "id": "coach-playoff-win",
+   "category": "Coaches",
+   "answerKind": "coach",
+   "text": "Head coaches who won a playoff game (2010–2025 seasons)",
+   "answers": [
+    {
+     "name": "Andy Reid",
+     "tier": 1,
+     "note": "18 wins"
+    },
+    {
+     "name": "Bill Belichick",
+     "tier": 1,
+     "note": "16 wins"
+    },
+    {
+     "name": "John Harbaugh",
+     "tier": 1,
+     "note": "10 wins"
+    },
+    {
+     "name": "Mike McCarthy",
+     "tier": 1,
+     "note": "10 wins"
+    },
+    {
+     "name": "Pete Carroll",
+     "tier": 1,
+     "note": "10 wins"
+    },
+    {
+     "name": "Sean McVay",
+     "tier": 1,
+     "note": "10 wins"
+    },
+    {
+     "name": "Mike Tomlin",
+     "tier": 1,
+     "note": "5 wins"
+    },
+    {
+     "name": "Kyle Shanahan",
+     "tier": 2,
+     "note": "9 wins"
+    },
+    {
+     "name": "Sean McDermott",
+     "tier": 2,
+     "note": "8 wins"
+    },
+    {
+     "name": "Bruce Arians",
+     "tier": 2,
+     "note": "6 wins"
+    },
+    {
+     "name": "Nick Sirianni",
+     "tier": 2,
+     "note": "6 wins"
+    },
+    {
+     "name": "Sean Payton",
+     "tier": 2,
+     "note": "6 wins"
+    },
+    {
+     "name": "Dan Quinn",
+     "tier": 2,
+     "note": "5 wins"
+    },
+    {
+     "name": "Doug Pederson",
+     "tier": 2,
+     "note": "5 wins"
+    },
+    {
+     "name": "Gary Kubiak",
+     "tier": 2,
+     "note": "5 wins"
+    },
+    {
+     "name": "Jim Harbaugh",
+     "tier": 2,
+     "note": "5 wins"
+    },
+    {
+     "name": "Tom Coughlin",
+     "tier": 2,
+     "note": "4 wins"
+    },
+    {
+     "name": "Mike Macdonald",
+     "tier": 2,
+     "note": "3 wins"
+    },
+    {
+     "name": "Dan Campbell",
+     "tier": 2,
+     "note": "2 wins"
+    },
+    {
+     "name": "Mike Vrabel",
+     "tier": 3,
+     "note": "5 wins"
+    },
+    {
+     "name": "Zac Taylor",
+     "tier": 3,
+     "note": "5 wins"
+    },
+    {
+     "name": "Chuck Pagano",
+     "tier": 3,
+     "note": "3 wins"
+    },
+    {
+     "name": "DeMeco Ryans",
+     "tier": 3,
+     "note": "3 wins"
+    },
+    {
+     "name": "John Fox",
+     "tier": 3,
+     "note": "3 wins"
+    },
+    {
+     "name": "Matt LaFleur",
+     "tier": 3,
+     "note": "3 wins"
+    },
+    {
+     "name": "Ron Rivera",
+     "tier": 3,
+     "note": "3 wins"
+    },
+    {
+     "name": "Lovie Smith",
+     "tier": 3,
+     "note": "1 win"
+    },
+    {
+     "name": "Todd Bowles",
+     "tier": 3,
+     "note": "1 win"
+    },
+    {
+     "name": "Bill O'Brien",
+     "tier": 4,
+     "note": "2 wins"
+    },
+    {
+     "name": "Doug Marrone",
+     "tier": 4,
+     "note": "2 wins"
+    },
+    {
+     "name": "Jason Garrett",
+     "tier": 4,
+     "note": "2 wins"
+    },
+    {
+     "name": "Mike Zimmer",
+     "tier": 4,
+     "note": "2 wins"
+    },
+    {
+     "name": "Rex Ryan",
+     "tier": 4,
+     "note": "2 wins"
+    },
+    {
+     "name": "Anthony Lynn",
+     "tier": 4,
+     "note": "1 win"
+    },
+    {
+     "name": "Ben Johnson",
+     "tier": 4,
+     "note": "1 win"
+    },
+    {
+     "name": "Brian Daboll",
+     "tier": 4,
+     "note": "1 win"
+    },
+    {
+     "name": "Frank Reich",
+     "tier": 4,
+     "note": "1 win"
+    },
+    {
+     "name": "Kevin Stefanski",
+     "tier": 4,
+     "note": "1 win"
+    },
+    {
+     "name": "Mike McCoy",
+     "tier": 4,
+     "note": "1 win"
+    },
+    {
+     "name": "Mike Smith",
+     "tier": 4,
+     "note": "1 win"
+    },
+    {
+     "name": "Mike Mularkey",
+     "tier": 5,
+     "note": "1 win"
+    }
+   ]
+  },
+  {
+   "id": "coach-lv",
+   "category": "Coaches",
+   "answerKind": "coach",
+   "text": "Head coaches of the Raiders (1999–2025)",
+   "hint": "Interim coaches count.",
+   "answers": [
+    {
+     "name": "Jon Gruden",
+     "tier": 1,
+     "note": "105 games"
+    },
+    {
+     "name": "Pete Carroll",
+     "tier": 1,
+     "note": "17 games"
+    },
+    {
+     "name": "Antonio Pierce",
+     "tier": 2,
+     "note": "26 games"
+    },
+    {
+     "name": "Hue Jackson",
+     "tier": 2,
+     "note": "16 games"
+    },
+    {
+     "name": "Jack Del Rio",
+     "tier": 2,
+     "note": "49 games"
+    },
+    {
+     "name": "Tom Cable",
+     "tier": 3,
+     "note": "44 games"
+    },
+    {
+     "name": "Dennis Allen",
+     "tier": 3,
+     "note": "36 games"
+    },
+    {
+     "name": "Bill Callahan",
+     "tier": 3,
+     "note": "35 games"
+    },
+    {
+     "name": "Norv Turner",
+     "tier": 4,
+     "note": "32 games"
+    },
+    {
+     "name": "Josh McDaniels",
+     "tier": 4,
+     "note": "25 games"
+    },
+    {
+     "name": "Lane Kiffin",
+     "tier": 4,
+     "note": "20 games"
+    },
+    {
+     "name": "Art Shell",
+     "tier": 4,
+     "note": "16 games"
+    },
+    {
+     "name": "Rich Bisaccia",
+     "tier": 4,
+     "note": "13 games"
+    },
+    {
+     "name": "Tony Sparano",
+     "tier": 5,
+     "note": "12 games"
+    }
+   ]
+  },
+  {
+   "id": "coach-cle",
+   "category": "Coaches",
+   "answerKind": "coach",
+   "text": "Head coaches of the Browns (1999–2025)",
+   "hint": "Interim coaches count.",
+   "answers": [
+    {
+     "name": "Kevin Stefanski",
+     "tier": 1,
+     "note": "104 games"
+    },
+    {
+     "name": "Hue Jackson",
+     "tier": 1,
+     "note": "40 games"
+    },
+    {
+     "name": "Romeo Crennel",
+     "tier": 2,
+     "note": "64 games"
+    },
+    {
+     "name": "Butch Davis",
+     "tier": 2,
+     "note": "60 games"
+    },
+    {
+     "name": "Chris Palmer",
+     "tier": 3,
+     "note": "32 games"
+    },
+    {
+     "name": "Eric Mangini",
+     "tier": 3,
+     "note": "32 games"
+    },
+    {
+     "name": "Mike Pettine",
+     "tier": 3,
+     "note": "32 games"
+    },
+    {
+     "name": "Pat Shurmur",
+     "tier": 4,
+     "note": "32 games"
+    },
+    {
+     "name": "Freddie Kitchens",
+     "tier": 4,
+     "note": "16 games"
+    },
+    {
+     "name": "Rob Chudzinski",
+     "tier": 4,
+     "note": "16 games"
+    },
+    {
+     "name": "Gregg Williams",
+     "tier": 4,
+     "note": "8 games"
+    },
+    {
+     "name": "Terry Robiskie",
+     "tier": 5,
+     "note": "5 games"
+    }
+   ]
+  }
+ ]
+}

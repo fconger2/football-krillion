@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+dist
+.data-cache
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+ios/App/Pods
+ios/App/App/public
+ios/App/build

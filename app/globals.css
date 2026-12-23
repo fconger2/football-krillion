@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import "@fontsource/barlow/latin-500.css";
+@import "@fontsource/barlow/latin-600.css";
+@import "@fontsource/barlow-condensed/latin-600.css";
+@import "@fontsource/barlow-condensed/latin-700.css";
+@source "../components";
+
+@theme {
+  --font-sans: "Barlow", system-ui, sans-serif;
+  --font-display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --color-turf: #0c3b25;
+  --color-turf-lift: #11492f;
+  --color-turf-deep: #072819;
+  --color-chalk: #f4f7f1;
+  --color-mist: #b9cfc0;
+  --color-bug: #0b120e;
+  --color-pylon: #ff6a2b;
+  --color-t1: #d5ddd7;
+  --color-t2: #6fb1ff;
+  --color-t3: #ffd84a;
+  --color-t4: #ff9747;
+  --color-t5: #7df3ec;
+}
+
+@layer base {
+  html { color-scheme: dark; background: var(--color-turf); -webkit-text-size-adjust: 100%; }
+  body { margin: 0; min-height: 100dvh; color: var(--color-chalk); font-family: var(--font-sans); font-weight: 500; -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 700; line-height: 1.05; text-wrap: balance; }
+  button { cursor: pointer; touch-action: manipulation; }
+  :focus-visible { outline: 3px solid var(--color-t3); outline-offset: 2px; }
+  dialog::backdrop { background: rgb(3 14 8 / 0.72); }
+}
+
+/* Mown stripes and a yard line every fifth band. */
+.turf {
+  background:
+    repeating-linear-gradient(180deg, transparent 0 358px, rgb(244 247 241 / 0.1) 358px 360px),
+    repeating-linear-gradient(180deg, var(--color-turf) 0 72px, var(--color-turf-lift) 72px 144px);
+}
+.safe { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
+.safe-top { padding-top: max(12px, env(safe-area-inset-top)); }
+.safe-bottom { padding-bottom: max(24px, env(safe-area-inset-bottom)); }
+
+@keyframes nudge { 25% { transform: translateX(-7px); } 75% { transform: translateX(7px); } }
+@keyframes stamp { from { transform: scale(1.35); opacity: 0; } }
+@keyframes rise { from { transform: translateY(28px); opacity: 0; } }
+.nudge { animation: nudge 0.16s linear 2; }
+.stamp { animation: stamp 0.24s cubic-bezier(0.2, 0.9, 0.3, 1.2) backwards; }
+.rise { animation: rise 0.28s ease-out; }
+@media (prefers-reduced-motion: reduce) { .nudge, .stamp, .rise { animation: none !important; } * { transition: none !important; } }
